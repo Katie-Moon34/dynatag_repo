@@ -1,0 +1,26 @@
+sample_id	group	assay	peak_mode	fastq_1	fastq_2	control	include	note
+P1HC_ATAC_1	P1HC_ATAC	ATAC	narrow	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/098/SRR11714298/SRR11714298_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/098/SRR11714298/SRR11714298_2.fastq.gz	-	yes	GSM4519349 Tao2021
+P1HC_ATAC_2	P1HC_ATAC	ATAC	narrow	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/099/SRR11714299/SRR11714299_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/099/SRR11714299/SRR11714299_2.fastq.gz	-	yes	GSM4519350 Tao2021
+P1SC_ATAC_1	P1SC_ATAC	ATAC	narrow	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/015/SRR11714315/SRR11714315_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/015/SRR11714315/SRR11714315_2.fastq.gz	-	yes	GSM4519366 Tao2021
+P1SC_ATAC_2	P1SC_ATAC	ATAC	narrow	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/016/SRR11714316/SRR11714316_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/016/SRR11714316/SRR11714316_2.fastq.gz	-	yes	GSM4519367 Tao2021
+P21cSC_ATAC_1	P21cSC_ATAC	ATAC	narrow	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/033/SRR11714333/SRR11714333_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/033/SRR11714333/SRR11714333_2.fastq.gz	-	yes	GSM4519384 Tao2021
+P21cSC_ATAC_2	P21cSC_ATAC	ATAC	narrow	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/034/SRR11714334/SRR11714334_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/034/SRR11714334/SRR11714334_2.fastq.gz	-	yes	GSM4519385 Tao2021
+P21uSC_ATAC_1	P21uSC_ATAC	ATAC	narrow	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/037/SRR11714337/SRR11714337_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/037/SRR11714337/SRR11714337_2.fastq.gz	-	no	GSM4519388 utricle SC
+P21uSC_ATAC_2	P21uSC_ATAC	ATAC	narrow	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/038/SRR11714338/SRR11714338_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/038/SRR11714338/SRR11714338_2.fastq.gz	-	no	GSM4519389 utricle SC
+P1SC_H3K4me1_1	P1SC_H3K4me1	histone	broad	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/017/SRR11714317/SRR11714317_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/017/SRR11714317/SRR11714317_2.fastq.gz	-	yes	GSM4519368 CUT&RUN
+P1SC_H3K4me1_2	P1SC_H3K4me1	histone	broad	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/018/SRR11714318/SRR11714318_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/018/SRR11714318/SRR11714318_2.fastq.gz	-	yes	GSM4519369 CUT&RUN
+P6SC_H3K4me1_1	P6SC_H3K4me1	histone	broad	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/029/SRR11714329/SRR11714329_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/029/SRR11714329/SRR11714329_2.fastq.gz	-	yes	GSM4519380 CUT&RUN
+P6SC_H3K4me1_2	P6SC_H3K4me1	histone	broad	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/030/SRR11714330/SRR11714330_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/030/SRR11714330/SRR11714330_2.fastq.gz	-	yes	GSM4519381 CUT&RUN
+P21cSC_H3K4me1_1	P21cSC_H3K4me1	histone	broad	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/035/SRR11714335/SRR11714335_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/035/SRR11714335/SRR11714335_2.fastq.gz	-	yes	GSM4519386 CUT&RUN
+P21cSC_H3K4me1_2	P21cSC_H3K4me1	histone	broad	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/036/SRR11714336/SRR11714336_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/036/SRR11714336/SRR11714336_2.fastq.gz	-	yes	GSM4519387 CUT&RUN
+P1SC_H3K27ac_1	P1SC_H3K27ac	histone	narrow	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/021/SRR11714321/SRR11714321_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/021/SRR11714321/SRR11714321_2.fastq.gz	-	no	GSM4519372 CUT&RUN (rep failed: 22 peaks, excluded)
+P1SC_H3K27ac_2	P1SC_H3K27ac	histone	narrow	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/022/SRR11714322/SRR11714322_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/022/SRR11714322/SRR11714322_2.fastq.gz	-	yes	GSM4519373 CUT&RUN
+P1HC_H3K4me1_1	P1HC_H3K4me1	histone	broad	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/000/SRR11714300/SRR11714300_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/000/SRR11714300/SRR11714300_2.fastq.gz	-	yes	GSM4519351 CUT&RUN
+P1HC_H3K4me1_2	P1HC_H3K4me1	histone	broad	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/001/SRR11714301/SRR11714301_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/001/SRR11714301/SRR11714301_2.fastq.gz	-	yes	GSM4519352 CUT&RUN
+E17HC_ATOH1_1	E17HC_ATOH1	TF	narrow	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/041/SRR11714341/SRR11714341_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/041/SRR11714341/SRR11714341_2.fastq.gz	-	yes	GSM4519392 CUT&RUN
+E17HC_ATOH1_2	E17HC_ATOH1	TF	narrow	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/042/SRR11714342/SRR11714342_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR117/042/SRR11714342/SRR11714342_2.fastq.gz	-	yes	GSM4519393 CUT&RUN
+MY_IgG_1	MY_IgG	control	narrow	local/MY_IgG_1_R1.fastq.gz	local/MY_IgG_1_R2.fastq.gz	-	no	내 DynaTag IgG 대조군 (파일명 수정)
+MY_Sox2_1	MY_Sox2	TF	narrow	local/MY_Sox2_1_R1.fastq.gz	local/MY_Sox2_1_R2.fastq.gz	MY_IgG_1	no	내 DynaTag (파일명 수정)
+MY_Sox2_2	MY_Sox2	TF	narrow	local/MY_Sox2_2_R1.fastq.gz	local/MY_Sox2_2_R2.fastq.gz	MY_IgG_1	no	내 DynaTag (파일명 수정)
+MY_bCatenin_1	MY_bCatenin	TF	narrow	local/MY_bCatenin_1_R1.fastq.gz	local/MY_bCatenin_1_R2.fastq.gz	MY_IgG_1	no	내 DynaTag (파일명 수정)
+MY_H3K27me3_1	MY_H3K27me3	histone	broad	local/MY_H3K27me3_1_R1.fastq.gz	local/MY_H3K27me3_1_R2.fastq.gz	MY_IgG_1	no	내 DynaTag (파일명 수정)

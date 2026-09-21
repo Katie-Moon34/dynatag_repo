@@ -1,0 +1,84 @@
+Detecting adapter sequence for read1...
+>I7_Nextera_Transposase_1 | >Trans2_rc | >I7_Nextera_Transposase_1 | >Trans2_rc
+CTGTCTCTTATACACATCTCCGAGCCCACGAGAC
+
+Detecting adapter sequence for read2...
+>I5_Nextera_Transposase_1 | >Trans1_rc | >I5_Nextera_Transposase_1 | >Trans1_rc
+CTGTCTCTTATACACATCTGACGCTGCCGACGA
+
+Read1 before filtering:
+total reads: 25727364
+total bases: 1929552300
+Q20 bases: 1843265573(95.5281%)
+Q30 bases: 1718530448(89.0637%)
+Q40 bases: 590890294(30.6232%)
+
+Read2 before filtering:
+total reads: 25727364
+total bases: 1929552300
+Q20 bases: 1796010346(93.0791%)
+Q30 bases: 1666083184(86.3456%)
+Q40 bases: 570035265(29.5424%)
+
+Read1 after filtering:
+total reads: 24295647
+total bases: 1712735225
+Q20 bases: 1663571552(97.1295%)
+Q30 bases: 1564410925(91.3399%)
+Q40 bases: 557075733(32.5255%)
+
+Read2 after filtering:
+total reads: 24295647
+total bases: 1712627244
+Q20 bases: 1649859413(96.335%)
+Q30 bases: 1540091650(89.9257%)
+Q40 bases: 538531223(31.4447%)
+
+Filtering result:
+reads passed filter: 48591294
+reads failed due to low quality: 2835292
+reads failed due to too many N: 26620
+reads failed due to too short: 654
+reads failed due to adapter dimer: 868
+reads with adapter trimmed: 11061907
+bases trimmed due to adapters: 222362470
+
+Duplication rate: 19.4944%
+
+Insert size peak (evaluated by paired-end reads): 51
+
+JSON report: /Users/katiemoon/Documents/hc_epigenetics/results/qc/P1SC_ATAC_1.fastp.json
+HTML report: /Users/katiemoon/Documents/hc_epigenetics/results/qc/P1SC_ATAC_1.fastp.html
+
+fastp -i /Users/katiemoon/Documents/hc_epigenetics/data/fastq/P1SC_ATAC_1_R1.fastq.gz -I /Users/katiemoon/Documents/hc_epigenetics/data/fastq/P1SC_ATAC_1_R2.fastq.gz -o /Users/katiemoon/Documents/hc_epigenetics/data/trimmed/P1SC_ATAC_1_R1.fq.gz -O /Users/katiemoon/Documents/hc_epigenetics/data/trimmed/P1SC_ATAC_1_R2.fq.gz -w 6 --detect_adapter_for_pe --trim_poly_g -j /Users/katiemoon/Documents/hc_epigenetics/results/qc/P1SC_ATAC_1.fastp.json -h /Users/katiemoon/Documents/hc_epigenetics/results/qc/P1SC_ATAC_1.fastp.html 
+fastp v1.3.6, time used: 59 seconds
+[bam_sort_core] merging from 2 files and 6 in-memory blocks...
+WARNING: The minimum distance between intervals in your blacklist is 0. It makes little biological sense to include small regions between two blacklisted regions. Instead, these should likely be blacklisted as well.
+normalization: CPM
+There are 27043157 alignments, of which 0 are completely within a blacklist region.
+bamFilesList: ['/Users/katiemoon/Documents/hc_epigenetics/data/bam/P1SC_ATAC_1.filt.bam']
+binLength: 10
+numberOfSamples: None
+blackListFileName: ['/Users/katiemoon/Documents/hc_epigenetics/data/ref/mm10-blacklist.v2.bed']
+skipZeroOverZero: False
+bed_and_bin: False
+genomeChunkSize: None
+defaultFragmentLength: 178
+numberOfProcessors: 6
+verbose: False
+region: None
+bedFile: None
+minMappingQuality: None
+ignoreDuplicates: False
+chrsToSkip: []
+stepSize: 10
+center_read: False
+samFlag_include: None
+samFlag_exclude: None
+minFragmentLength: 0
+maxFragmentLength: 0
+zerosToNans: False
+smoothLength: None
+save_data: False
+out_file_for_raw_data: None
+maxPairedFragmentLength: 712

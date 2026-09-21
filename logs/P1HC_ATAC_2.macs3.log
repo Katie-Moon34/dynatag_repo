@@ -1,0 +1,43 @@
+INFO  @ 18 Sep 2026 11:34:55: [35 MB] 
+# Command line: callpeak -t /Users/katiemoon/Documents/hc_epigenetics/data/bam/P1HC_ATAC_2.filt.bam -f BAMPE -g mm -n P1HC_ATAC_2 --outdir /Users/katiemoon/Documents/hc_epigenetics/results/peaks/P1HC_ATAC_2 --nomodel --keep-dup all -q 0.01 --call-summits
+# ARGUMENTS LIST:
+# name = P1HC_ATAC_2
+# format = BAMPE
+# ChIP-seq file = ['/Users/katiemoon/Documents/hc_epigenetics/data/bam/P1HC_ATAC_2.filt.bam']
+# control file = None
+# effective genome size = 2.65e+09
+# band width = 300
+# model fold = [5, 50]
+# qvalue cutoff = 1.00e-02
+# The maximum gap between significant sites is assigned as the read length/tag size.
+# The minimum length of peaks is assigned as the predicted fragment length "d".
+# Larger dataset will be scaled towards smaller dataset.
+# Range for calculating regional lambda is: 10000 bps
+# Broad region calling is off
+# Paired-End mode is on
+# Searching for subpeak summits is on
+ 
+INFO  @ 18 Sep 2026 11:34:55: [35 MB] #1 read fragment files... 
+INFO  @ 18 Sep 2026 11:34:55: [35 MB] #1 read treatment fragments... 
+INFO  @ 18 Sep 2026 11:34:57: [63 MB]  1000000 fragments parsed 
+INFO  @ 18 Sep 2026 11:34:59: [72 MB]  2000000 fragments parsed 
+INFO  @ 18 Sep 2026 11:35:01: [80 MB]  3000000 fragments parsed 
+INFO  @ 18 Sep 2026 11:35:03: [88 MB]  4000000 fragments parsed 
+INFO  @ 18 Sep 2026 11:35:05: [95 MB]  5000000 fragments parsed 
+INFO  @ 18 Sep 2026 11:35:06: [105 MB]  6000000 fragments parsed 
+INFO  @ 18 Sep 2026 11:35:08: [115 MB]  7000000 fragments parsed 
+INFO  @ 18 Sep 2026 11:35:09: [121 MB] 7705511 fragments have been read. 
+INFO  @ 18 Sep 2026 11:35:14: [121 MB] #1 mean fragment size is determined as 196.8 bp from treatment 
+INFO  @ 18 Sep 2026 11:35:14: [121 MB] #1 fragment size = 196.8 
+INFO  @ 18 Sep 2026 11:35:14: [121 MB] #1  total fragments in treatment: 7705511 
+INFO  @ 18 Sep 2026 11:35:14: [121 MB] #1 finished! 
+INFO  @ 18 Sep 2026 11:35:14: [121 MB] #2 Build Peak Model... 
+INFO  @ 18 Sep 2026 11:35:14: [121 MB] #2 Skipped... 
+INFO  @ 18 Sep 2026 11:35:14: [121 MB] #3 Call peaks... 
+INFO  @ 18 Sep 2026 11:35:14: [121 MB] #3 Going to call summits inside each peak ... 
+INFO  @ 18 Sep 2026 11:35:14: [121 MB] #3 Pre-compute pvalue-qvalue table... 
+INFO  @ 18 Sep 2026 11:35:59: [543 MB] #3 Call peaks for each chromosome... 
+INFO  @ 18 Sep 2026 11:36:10: [568 MB] #4 Write output xls file... /Users/katiemoon/Documents/hc_epigenetics/results/peaks/P1HC_ATAC_2/P1HC_ATAC_2_peaks.xls 
+INFO  @ 18 Sep 2026 11:36:10: [568 MB] #4 Write peak in narrowPeak format file... /Users/katiemoon/Documents/hc_epigenetics/results/peaks/P1HC_ATAC_2/P1HC_ATAC_2_peaks.narrowPeak 
+INFO  @ 18 Sep 2026 11:36:10: [568 MB] #4 Write summits bed file... /Users/katiemoon/Documents/hc_epigenetics/results/peaks/P1HC_ATAC_2/P1HC_ATAC_2_summits.bed 
+INFO  @ 18 Sep 2026 11:36:10: [568 MB] Done! 

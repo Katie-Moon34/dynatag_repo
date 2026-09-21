@@ -1,0 +1,28 @@
+HC enhancers analysed: 6197
+with Sox2 motif: 16.9%   with Tcf/Lef motif: 13.5%   both: 3.9%
+
+-- by open_P1SC
+                   n  Sox2  Tcf_Lef  both
+open_P1SC                                
+closed_in_P1SC  5873 16.3%    13.3%  3.7%
+open_in_P1SC     324 26.9%    17.3%  7.1%
+
+-- by open_P21SC
+                    n  Sox2  Tcf_Lef  both
+open_P21SC                                
+closed_in_P21SC  6113 16.8%    13.4%  3.8%
+open_in_P21SC      84 20.2%    19.0%  4.8%
+
+-- by K4me1_P21SC
+                   n  Sox2  Tcf_Lef  both
+K4me1_P21SC                              
+K4me1_lost      5376 16.6%    12.7%  3.5%
+K4me1_retained   821 19.1%    18.6%  6.3%
+
+-- by P21 SC accessibility x H3K4me1
+                                   n  Sox2  Tcf_Lef
+open_P21SC      K4me1_P21SC                        
+closed_in_P21SC K4me1_lost      5332 16.4%    12.7%
+                K4me1_retained   781 19.7%    18.7%
+open_in_P21SC   K4me1_lost        44 31.8%    20.5%
+                K4me1_retained    40  7.5%    17.5%

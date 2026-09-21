@@ -1,0 +1,81 @@
+
+	Peak file = /Users/katiemoon/Documents/hc_epigenetics/results/compare/atac_sets/P1_SC_specific.bed
+	Genome = mm10
+	Organism = mouse
+	Peak/BED file conversion summary:
+		BED/Header formatted lines: 23772
+		peakfile formatted lines: 0
+		Duplicated Peak IDs: 0
+
+	Peak File Statistics:
+		Total Peaks: 23772
+		Redundant Peak IDs: 0
+		Peaks lacking information: 0 (need at least 5 columns per peak)
+		Peaks with misformatted coordinates: 0 (should be integer)
+		Peaks with misformatted strand: 0 (should be either +/- or 0/1)
+
+	Peak file looks good!
+
+	Reading Positions...
+	-----------------------
+	offset=0
+	Finding Closest TSS...
+	Annotating:....................
+		Annotation	Number of peaks	Total size (bp)	Log2 Ratio (obs/exp)	LogP enrichment (+values depleted)
+		3UTR	177.0	20931892	-0.096	1.618
+		miRNA	2.0	34262	2.691	-3.242
+		ncRNA	105.0	4421991	1.394	-39.263
+		TTS	238.0	28468393	-0.112	2.130
+		pseudo	5.0	578215	-0.064	0.551
+		Exon	701.0	35013924	1.148	-179.792
+		Intron	10152.0	962088562	0.224	-192.525
+		Intergenic	10223.0	1545159908	-0.450	1194.015
+		Promoter	1752.0	31483328	2.622	-1768.477
+		5UTR	417.0	2374057	4.281	-848.953
+		snoRNA	0.0	19	-0.000	0.000
+		rRNA	0.0	5631	-0.072	0.051
+	NOTE: If this part takes more than 2 minutes, there is a good chance
+		your machine ran out of memory: consider hitting ctrl+C and rerunning
+		the command with "-noann"
+	To capture annotation stats in a file, use "-annStats <filename>" next time
+	Annotating:....................
+		Annotation	Number of peaks	Total size (bp)	Log2 Ratio (obs/exp)	LogP enrichment (+values depleted)
+		3UTR	177.0	20931892	-0.095	1.609
+		Other	31.0	7145139	-1.058	12.841
+		RC?	0.0	10979	-0.136	0.099
+		RNA	0.0	113962	-1.021	1.029
+		miRNA	2.0	34262	2.692	-3.243
+		ncRNA	105.0	4421991	1.394	-39.292
+		TTS	238.0	28468393	-0.112	2.117
+		LINE	769.0	520779584	-2.613	2927.099
+		LINE?	0.0	8168	-0.103	0.074
+		srpRNA	1.0	42953	1.366	-1.135
+		SINE	385.0	193418762	-2.182	824.733
+		RC	0.0	65629	-0.672	0.593
+		tRNA	2.0	265758	-0.263	0.563
+		DNA?	7.0	142070	2.448	-7.892
+		pseudo	5.0	578215	-0.063	0.550
+		DNA	174.0	28318869	-0.556	17.278
+		Exon	701.0	35013924	1.148	-179.970
+		Intron	8717.0	609603944	0.663	-1098.498
+		Intergenic	8463.0	773369385	0.277	-217.071
+		Promoter	1752.0	31483328	2.623	-1769.153
+		5UTR	417.0	2374057	4.281	-849.133
+		snoRNA	0.0	19	-0.000	0.000
+		LTR?	2.0	192386	0.203	-0.657
+		scRNA	1.0	576021	-2.379	3.378
+		CpG-Island	501.0	2981731	4.217	-999.206
+		Low_complexity	52.0	18457473	-1.681	56.943
+		LTR	1193.0	292469782	-1.147	552.839
+		Simple_repeat	61.0	55203169	-3.031	316.411
+		snRNA	2.0	236385	-0.094	0.446
+		Unknown	11.0	1202308	0.018	-0.648
+		SINE?	0.0	29758	-0.343	0.269
+		Satellite	1.0	3651494	-5.044	29.479
+		rRNA	2.0	165619	0.419	-0.819
+	Counting Tags in Peaks from each directory...
+	Organism: mouse
+	Loading Gene Informaiton...
+	Outputing Annotation File...
+	Done annotating peaks file
+

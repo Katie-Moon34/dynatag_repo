@@ -1,0 +1,84 @@
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 5996529
+total bases: 221871573
+Q20 bases: 205444781(92.5963%)
+Q30 bases: 199158721(89.7631%)
+Q40 bases: 0(0%)
+
+Read2 before filtering:
+total reads: 5996529
+total bases: 221871573
+Q20 bases: 198174300(89.3194%)
+Q30 bases: 191107225(86.1342%)
+Q40 bases: 0(0%)
+
+Read1 after filtering:
+total reads: 5715347
+total bases: 211364910
+Q20 bases: 197154839(93.277%)
+Q30 bases: 191441307(90.5738%)
+Q40 bases: 0(0%)
+
+Read2 after filtering:
+total reads: 5715347
+total bases: 211360580
+Q20 bases: 192352246(91.0067%)
+Q30 bases: 185914190(87.9607%)
+Q40 bases: 0(0%)
+
+Filtering result:
+reads passed filter: 11430694
+reads failed due to low quality: 514114
+reads failed due to too many N: 1034
+reads failed due to too short: 8218
+reads failed due to adapter dimer: 38998
+reads with adapter trimmed: 77960
+bases trimmed due to adapters: 1607221
+
+Duplication rate: 4.43053%
+
+Insert size peak (evaluated by paired-end reads): 0
+
+JSON report: /Users/katiemoon/Documents/hc_epigenetics/results/qc/P6SC_H3K4me1_1.fastp.json
+HTML report: /Users/katiemoon/Documents/hc_epigenetics/results/qc/P6SC_H3K4me1_1.fastp.html
+
+fastp -i /Users/katiemoon/Documents/hc_epigenetics/data/fastq/P6SC_H3K4me1_1_R1.fastq.gz -I /Users/katiemoon/Documents/hc_epigenetics/data/fastq/P6SC_H3K4me1_1_R2.fastq.gz -o /Users/katiemoon/Documents/hc_epigenetics/data/trimmed/P6SC_H3K4me1_1_R1.fq.gz -O /Users/katiemoon/Documents/hc_epigenetics/data/trimmed/P6SC_H3K4me1_1_R2.fq.gz -w 6 --detect_adapter_for_pe --trim_poly_g -j /Users/katiemoon/Documents/hc_epigenetics/results/qc/P6SC_H3K4me1_1.fastp.json -h /Users/katiemoon/Documents/hc_epigenetics/results/qc/P6SC_H3K4me1_1.fastp.html 
+fastp v1.3.6, time used: 14 seconds
+[bam_sort_core] merging from 0 files and 6 in-memory blocks...
+WARNING: The minimum distance between intervals in your blacklist is 0. It makes little biological sense to include small regions between two blacklisted regions. Instead, these should likely be blacklisted as well.
+normalization: CPM
+There are 8158112 alignments, of which 0 are completely within a blacklist region.
+bamFilesList: ['/Users/katiemoon/Documents/hc_epigenetics/data/bam/P6SC_H3K4me1_1.filt.bam']
+binLength: 10
+numberOfSamples: None
+blackListFileName: ['/Users/katiemoon/Documents/hc_epigenetics/data/ref/mm10-blacklist.v2.bed']
+skipZeroOverZero: False
+bed_and_bin: False
+genomeChunkSize: None
+defaultFragmentLength: 251
+numberOfProcessors: 6
+verbose: False
+region: None
+bedFile: None
+minMappingQuality: None
+ignoreDuplicates: False
+chrsToSkip: []
+stepSize: 10
+center_read: False
+samFlag_include: None
+samFlag_exclude: None
+minFragmentLength: 0
+maxFragmentLength: 0
+zerosToNans: False
+smoothLength: None
+save_data: False
+out_file_for_raw_data: None
+maxPairedFragmentLength: 1004

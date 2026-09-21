@@ -1,0 +1,33 @@
+Set B — Tao 2021 방식 (HC 유전자 TSS 2~200 kb + P1 SC 히스톤 마크)
+ATAC union 중 창 안: 9333
+  active       199
+  primed      3169
+  k27only      225
+  unmarked    5740
+
+active 인핸서의 상태 (n=199)
+  P1 HC 에서 열림                   110   55.3%
+  P1 SC 에서 열림                   166   83.4%
+  P21 SC 에서 열림                   76   38.2%
+  P21 SC H3K4me1 유지             148   74.4%
+  Set A (HC-특이) 에도 포함            10    5.0%
+
+decommissioning 축 — active 중:
+  P21 SC 에서 H3K4me1 소실 :     51
+  P21 SC 에서 H3K4me1 유지 :    148
+
+== 마크 정의: P1 HC H3K4me1 (Tao 논문과 동일)
+== ATOH1 결합 (E17 HC CUT&RUN, consensus 4602 peaks) 로 검증
+  HC 유전자 인핸서 전체          n= 3368   ATOH1 결합   488  (14.5%)
+    P1 SC 에서 열림          n= 1294   ATOH1 결합   185  (14.3%)
+      P21 에 닫힘           n= 1084   ATOH1 결합   142  (13.1%)
+      P21 에도 열림          n=  210   ATOH1 결합    43  (20.5%)
+  창 안 unmarked (대조)      n= 5740   ATOH1 결합   150  ( 2.6%)
+
+== 핵심 세트: SC 에서 열려 있는 HC 인핸서 (DynaTag 를 올릴 좌표)
+  HC 유전자 인핸서 (active + primed)      :   3368
+    P1 SC 에서 열림                        :   1294   38.4%
+    P1 SC 에서 닫힘                        :   2074   61.6%
+  P1 SC 에서 열린 것 중 (n=1294)
+    P21 SC 에서도 열림 (유지)              :    210   16.2%
+    P21 SC 에서 닫힘 (decommissioned)      :   1084   83.8%

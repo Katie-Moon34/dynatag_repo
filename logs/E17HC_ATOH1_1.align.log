@@ -1,0 +1,84 @@
+Detecting adapter sequence for read1...
+>Nextera_LMP_Read1_External_Adapter | >Illumina Multiplexing Index Sequencing Primer
+GATCGGAAGAGCACACGTCTGAACTCCAGTCAC
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 12535817
+total bases: 463825229
+Q20 bases: 454359675(97.9592%)
+Q30 bases: 450259261(97.0752%)
+Q40 bases: 0(0%)
+
+Read2 before filtering:
+total reads: 12535817
+total bases: 463825229
+Q20 bases: 445491267(96.0472%)
+Q30 bases: 439637968(94.7853%)
+Q40 bases: 0(0%)
+
+Read1 after filtering:
+total reads: 10019758
+total bases: 370428372
+Q20 bases: 363382501(98.0979%)
+Q30 bases: 359951828(97.1718%)
+Q40 bases: 0(0%)
+
+Read2 after filtering:
+total reads: 10019758
+total bases: 370430419
+Q20 bases: 359455426(97.0372%)
+Q30 bases: 355782553(96.0457%)
+Q40 bases: 0(0%)
+
+Filtering result:
+reads passed filter: 20039516
+reads failed due to low quality: 406692
+reads failed due to too many N: 4158
+reads failed due to too short: 118258
+reads failed due to adapter dimer: 4503010
+reads with adapter trimmed: 4683374
+bases trimmed due to adapters: 167605139
+
+Duplication rate: 46.5489%
+
+Insert size peak (evaluated by paired-end reads): 0
+
+JSON report: /Users/katiemoon/Documents/hc_epigenetics/results/qc/E17HC_ATOH1_1.fastp.json
+HTML report: /Users/katiemoon/Documents/hc_epigenetics/results/qc/E17HC_ATOH1_1.fastp.html
+
+fastp -i /Users/katiemoon/Documents/hc_epigenetics/data/fastq/E17HC_ATOH1_1_R1.fastq.gz -I /Users/katiemoon/Documents/hc_epigenetics/data/fastq/E17HC_ATOH1_1_R2.fastq.gz -o /Users/katiemoon/Documents/hc_epigenetics/data/trimmed/E17HC_ATOH1_1_R1.fq.gz -O /Users/katiemoon/Documents/hc_epigenetics/data/trimmed/E17HC_ATOH1_1_R2.fq.gz -w 6 --detect_adapter_for_pe --trim_poly_g -j /Users/katiemoon/Documents/hc_epigenetics/results/qc/E17HC_ATOH1_1.fastp.json -h /Users/katiemoon/Documents/hc_epigenetics/results/qc/E17HC_ATOH1_1.fastp.html 
+fastp v1.3.6, time used: 15 seconds
+[bam_sort_core] merging from 0 files and 6 in-memory blocks...
+WARNING: The minimum distance between intervals in your blacklist is 0. It makes little biological sense to include small regions between two blacklisted regions. Instead, these should likely be blacklisted as well.
+normalization: CPM
+There are 2382490 alignments, of which 0 are completely within a blacklist region.
+bamFilesList: ['/Users/katiemoon/Documents/hc_epigenetics/data/bam/E17HC_ATOH1_1.filt.bam']
+binLength: 10
+numberOfSamples: None
+blackListFileName: ['/Users/katiemoon/Documents/hc_epigenetics/data/ref/mm10-blacklist.v2.bed']
+skipZeroOverZero: False
+bed_and_bin: False
+genomeChunkSize: None
+defaultFragmentLength: 288
+numberOfProcessors: 6
+verbose: False
+region: None
+bedFile: None
+minMappingQuality: None
+ignoreDuplicates: False
+chrsToSkip: []
+stepSize: 10
+center_read: False
+samFlag_include: None
+samFlag_exclude: None
+minFragmentLength: 0
+maxFragmentLength: 0
+zerosToNans: False
+smoothLength: None
+save_data: False
+out_file_for_raw_data: None
+maxPairedFragmentLength: 1152

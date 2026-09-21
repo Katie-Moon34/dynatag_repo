@@ -1,0 +1,40 @@
+# ============================================================
+#  hc_epigenetics — .gitignore
+#  원칙: 원본 데이터와 "다시 만들 수 있는 큰 중간 파일"은 올리지 않는다.
+#        코드, 설정, 샘플 시트, 피크, 표, 그림, 모티프 결과는 올린다.
+# ============================================================
+
+# ---- 원본/중간 데이터 (FASTQ, BAM, 참조 게놈, 저자 다운로드) ----
+data/
+
+# ---- bigWig (1.2 GB, IGV 전용. 02_align.sh 가 BAM 에서 다시 만듦) ----
+results/bigwig/
+
+# ---- deeptools 중간 행렬 (수백 MB, computeMatrix 로 재생성) ----
+*.npz
+matrix_*.gz
+tss_matrix.gz
+
+# ---- MACS 부산물 (broadPeak/narrowPeak 와 중복) ----
+*_peaks.xls
+*_peaks.gappedPeak
+
+# ---- HOMER 상세 출력 (모티프별 하위 폴더 수천 개. knownResults.txt/html 은 유지) ----
+knownResults/
+homerResults/
+*.motif.png
+motifFindingParameters.txt
+
+# ---- 임시/백업/시스템 ----
+*.bak
+*.tmp
+*.done
+.DS_Store
+._*
+.group_map.tsv
+
+# ---- 절대 올리면 안 되는 것 ----
+*.pem
+*id_rsa*
+*id_ed25519*
+.env

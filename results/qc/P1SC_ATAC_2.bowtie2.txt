@@ -1,0 +1,6 @@
+39380122 reads; of these:
+  39380122 (100.00%) were paired; of these:
+    1036176 (2.63%) aligned concordantly 0 times
+    24173620 (61.39%) aligned concordantly exactly 1 time
+    14170326 (35.98%) aligned concordantly >1 times
+97.37% overall alignment rate

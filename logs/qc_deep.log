@@ -1,0 +1,276 @@
+
+
+BAM file : /Users/katiemoon/Documents/hc_epigenetics/data/bam/P1HC_ATAC_1.filt.bam
+Sample size: 9541
+
+Fragment lengths:
+Min.: 22.0
+1st Qu.: 71.0
+Mean: 194.98186772874962
+Median: 177.0
+3rd Qu.: 267.0
+Max.: 853.0
+Std: 137.86550618304466
+MAD: 102.0
+Len. 10%: 38.0
+Len. 20%: 55.0
+Len. 30%: 97.0
+Len. 40%: 155.0
+Len. 60%: 197.0
+Len. 70%: 232.0
+Len. 80%: 314.0
+Len. 90%: 386.0
+Len. 99%: 586.6000000000004
+
+
+Read lengths:
+Sample size: 9541
+
+Min.: 10.0
+1st Qu.: 33.0
+Mean: 32.99465464835971
+Median: 33.0
+3rd Qu.: 34.0
+Max.: 34.0
+Std: 1.0174418221951882
+MAD: 1.0
+Len. 10%: 32.0
+Len. 20%: 32.0
+Len. 30%: 33.0
+Len. 40%: 33.0
+Len. 60%: 33.0
+Len. 70%: 34.0
+Len. 80%: 34.0
+Len. 90%: 34.0
+Len. 99%: 34.0
+
+
+
+BAM file : /Users/katiemoon/Documents/hc_epigenetics/data/bam/P1HC_ATAC_2.filt.bam
+Sample size: 8290
+
+Fragment lengths:
+Min.: 22.0
+1st Qu.: 67.0
+Mean: 195.89083232810614
+Median: 176.0
+3rd Qu.: 271.0
+Max.: 928.0
+Std: 143.4795228822592
+MAD: 105.0
+Len. 10%: 38.0
+Len. 20%: 54.0
+Len. 30%: 90.0
+Len. 40%: 151.0
+Len. 60%: 197.0
+Len. 70%: 228.0
+Len. 80%: 318.2000000000007
+Len. 90%: 392.10000000000036
+Len. 99%: 615.2200000000012
+
+
+Read lengths:
+Sample size: 8290
+
+Min.: 15.0
+1st Qu.: 33.0
+Mean: 32.982629674306395
+Median: 33.0
+3rd Qu.: 34.0
+Max.: 34.0
+Std: 0.9688451255665954
+MAD: 1.0
+Len. 10%: 32.0
+Len. 20%: 32.0
+Len. 30%: 33.0
+Len. 40%: 33.0
+Len. 60%: 33.0
+Len. 70%: 34.0
+Len. 80%: 34.0
+Len. 90%: 34.0
+Len. 99%: 34.0
+
+
+
+BAM file : /Users/katiemoon/Documents/hc_epigenetics/data/bam/P1SC_ATAC_1.filt.bam
+Sample size: 14797
+
+Fragment lengths:
+Min.: 17.0
+1st Qu.: 89.0
+Mean: 203.67581266472934
+Median: 180.0
+3rd Qu.: 259.0
+Max.: 974.0
+Std: 145.20068302376495
+MAD: 87.0
+Len. 10%: 48.0
+Len. 20%: 74.0
+Len. 30%: 110.0
+Len. 40%: 157.0
+Len. 60%: 204.0
+Len. 70%: 233.0
+Len. 80%: 304.0
+Len. 90%: 399.0
+Len. 99%: 691.039999999999
+
+
+Read lengths:
+Sample size: 14797
+
+Min.: 21.0
+1st Qu.: 70.0
+Mean: 66.89856051902413
+Median: 70.0
+3rd Qu.: 71.0
+Max.: 71.0
+Std: 9.238238594603088
+MAD: 1.0
+Len. 10%: 52.0
+Len. 20%: 70.0
+Len. 30%: 70.0
+Len. 40%: 70.0
+Len. 60%: 71.0
+Len. 70%: 71.0
+Len. 80%: 71.0
+Len. 90%: 71.0
+Len. 99%: 71.0
+
+
+
+BAM file : /Users/katiemoon/Documents/hc_epigenetics/data/bam/P1SC_ATAC_2.filt.bam
+Sample size: 15726
+
+Fragment lengths:
+Min.: 23.0
+1st Qu.: 74.0
+Mean: 170.8082792827165
+Median: 153.0
+3rd Qu.: 223.0
+Max.: 896.0
+Std: 118.18092627080715
+MAD: 76.0
+Len. 10%: 46.0
+Len. 20%: 65.0
+Len. 30%: 85.0
+Len. 40%: 114.0
+Len. 60%: 179.0
+Len. 70%: 206.0
+Len. 80%: 248.0
+Len. 90%: 352.0
+Len. 99%: 538.0
+
+
+Read lengths:
+Sample size: 15726
+
+Min.: 15.0
+1st Qu.: 36.0
+Mean: 35.9690957649752
+Median: 36.0
+3rd Qu.: 37.0
+Max.: 37.0
+Std: 1.1117452031742687
+MAD: 1.0
+Len. 10%: 35.0
+Len. 20%: 35.0
+Len. 30%: 36.0
+Len. 40%: 36.0
+Len. 60%: 36.0
+Len. 70%: 37.0
+Len. 80%: 37.0
+Len. 90%: 37.0
+Len. 99%: 37.0
+
+
+
+BAM file : /Users/katiemoon/Documents/hc_epigenetics/data/bam/P21cSC_ATAC_1.filt.bam
+Sample size: 8409
+
+Fragment lengths:
+Min.: 22.0
+1st Qu.: 115.0
+Mean: 186.14258532524676
+Median: 181.0
+3rd Qu.: 227.0
+Max.: 731.0
+Std: 103.67098653865663
+MAD: 54.0
+Len. 10%: 46.0
+Len. 20%: 81.0
+Len. 30%: 142.0
+Len. 40%: 166.0
+Len. 60%: 195.0
+Len. 70%: 211.59999999999945
+Len. 80%: 262.0
+Len. 90%: 347.0
+Len. 99%: 448.9200000000001
+
+
+Read lengths:
+Sample size: 8409
+
+Min.: 14.0
+1st Qu.: 33.0
+Mean: 33.01534070638601
+Median: 33.0
+3rd Qu.: 34.0
+Max.: 34.0
+Std: 0.9662530874474906
+MAD: 1.0
+Len. 10%: 32.0
+Len. 20%: 32.0
+Len. 30%: 33.0
+Len. 40%: 33.0
+Len. 60%: 33.0
+Len. 70%: 34.0
+Len. 80%: 34.0
+Len. 90%: 34.0
+Len. 99%: 34.0
+
+
+
+BAM file : /Users/katiemoon/Documents/hc_epigenetics/data/bam/P21cSC_ATAC_2.filt.bam
+Sample size: 16540
+
+Fragment lengths:
+Min.: 12.0
+1st Qu.: 78.0
+Mean: 167.55175332527207
+Median: 166.0
+3rd Qu.: 215.0
+Max.: 844.0
+Std: 101.4880049914447
+MAD: 68.0
+Len. 10%: 43.0
+Len. 20%: 64.0
+Len. 30%: 99.0
+Len. 40%: 141.0
+Len. 60%: 185.0
+Len. 70%: 203.0
+Len. 80%: 235.0
+Len. 90%: 318.0
+Len. 99%: 433.0
+
+
+Read lengths:
+Sample size: 16540
+
+Min.: 14.0
+1st Qu.: 33.0
+Mean: 32.988331318016925
+Median: 33.0
+3rd Qu.: 34.0
+Max.: 34.0
+Std: 0.9751677356841246
+MAD: 1.0
+Len. 10%: 32.0
+Len. 20%: 32.0
+Len. 30%: 33.0
+Len. 40%: 33.0
+Len. 60%: 33.0
+Len. 70%: 34.0
+Len. 80%: 34.0
+Len. 90%: 34.0
+Len. 99%: 34.0
+

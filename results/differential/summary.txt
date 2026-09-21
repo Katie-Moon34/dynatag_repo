@@ -1,0 +1,16 @@
+union regions	76375
+thresholds	|log2FC|>=1.0, all reps concordant, group mean (in-peak normalised) >=0.5
+  scale_factor	P1HC_ATAC_1	1.189	(in-peak sum before: 34850)
+  scale_factor	P1HC_ATAC_2	1.189	(in-peak sum before: 34864)
+  scale_factor	P1SC_ATAC_1	0.424	(in-peak sum before: 97783)
+  scale_factor	P1SC_ATAC_2	0.989	(in-peak sum before: 41919)
+  scale_factor	P21cSC_ATAC_1	1.989	(in-peak sum before: 20840)
+  scale_factor	P21cSC_ATAC_2	2.252	(in-peak sum before: 18399)
+HC_specific	10703
+SC_specific	10333
+shared	12889
+P1SC_open_P21_closed	8712
+P21_retained	20165
+P21_gained	7395
+HC_enhancers (HC-특이, 원거리)	    6197
+SC_enhancers (SC-특이, 원거리)	    9893

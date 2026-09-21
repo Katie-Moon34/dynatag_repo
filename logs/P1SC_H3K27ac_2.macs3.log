@@ -1,0 +1,44 @@
+INFO  @ 18 Sep 2026 11:52:03: [35 MB] 
+# Command line: callpeak -t /Users/katiemoon/Documents/hc_epigenetics/data/bam/P1SC_H3K27ac_2.filt.bam -f BAMPE -g mm -n P1SC_H3K27ac_2 --outdir /Users/katiemoon/Documents/hc_epigenetics/results/peaks/P1SC_H3K27ac_2 -q 0.05
+# ARGUMENTS LIST:
+# name = P1SC_H3K27ac_2
+# format = BAMPE
+# ChIP-seq file = ['/Users/katiemoon/Documents/hc_epigenetics/data/bam/P1SC_H3K27ac_2.filt.bam']
+# control file = None
+# effective genome size = 2.65e+09
+# band width = 300
+# model fold = [5, 50]
+# qvalue cutoff = 5.00e-02
+# The maximum gap between significant sites is assigned as the read length/tag size.
+# The minimum length of peaks is assigned as the predicted fragment length "d".
+# Larger dataset will be scaled towards smaller dataset.
+# Range for calculating regional lambda is: 10000 bps
+# Broad region calling is off
+# Paired-End mode is on
+ 
+INFO  @ 18 Sep 2026 11:52:03: [35 MB] #1 read fragment files... 
+INFO  @ 18 Sep 2026 11:52:03: [35 MB] #1 read treatment fragments... 
+INFO  @ 18 Sep 2026 11:52:05: [64 MB]  1000000 fragments parsed 
+INFO  @ 18 Sep 2026 11:52:08: [73 MB]  2000000 fragments parsed 
+INFO  @ 18 Sep 2026 11:52:10: [82 MB]  3000000 fragments parsed 
+INFO  @ 18 Sep 2026 11:52:13: [90 MB]  4000000 fragments parsed 
+INFO  @ 18 Sep 2026 11:52:15: [100 MB]  5000000 fragments parsed 
+INFO  @ 18 Sep 2026 11:52:17: [109 MB]  6000000 fragments parsed 
+INFO  @ 18 Sep 2026 11:52:19: [120 MB] 6653980 fragments have been read. 
+INFO  @ 18 Sep 2026 11:52:22: [120 MB] #1 mean fragment size is determined as 319.3 bp from treatment 
+INFO  @ 18 Sep 2026 11:52:22: [120 MB] #1 fragment size = 319.3 
+INFO  @ 18 Sep 2026 11:52:22: [120 MB] #1  total fragments in treatment: 6653980 
+INFO  @ 18 Sep 2026 11:52:22: [120 MB] #1 user defined the maximum fragments... 
+INFO  @ 18 Sep 2026 11:52:22: [120 MB] #1 filter out redundant fragments by allowing at most 1 identical fragment(s) 
+INFO  @ 18 Sep 2026 11:52:29: [137 MB] #1  fragments after filtering in treatment: 6653980 
+INFO  @ 18 Sep 2026 11:52:29: [137 MB] #1  Redundant rate of treatment: 0.00 
+INFO  @ 18 Sep 2026 11:52:29: [137 MB] #1 finished! 
+INFO  @ 18 Sep 2026 11:52:29: [137 MB] #2 Build Peak Model... 
+INFO  @ 18 Sep 2026 11:52:29: [137 MB] #2 Skipped... 
+INFO  @ 18 Sep 2026 11:52:29: [137 MB] #3 Call peaks... 
+INFO  @ 18 Sep 2026 11:52:29: [137 MB] #3 Pre-compute pvalue-qvalue table... 
+INFO  @ 18 Sep 2026 11:53:08: [520 MB] #3 Call peaks for each chromosome... 
+INFO  @ 18 Sep 2026 11:53:15: [520 MB] #4 Write output xls file... /Users/katiemoon/Documents/hc_epigenetics/results/peaks/P1SC_H3K27ac_2/P1SC_H3K27ac_2_peaks.xls 
+INFO  @ 18 Sep 2026 11:53:15: [520 MB] #4 Write peak in narrowPeak format file... /Users/katiemoon/Documents/hc_epigenetics/results/peaks/P1SC_H3K27ac_2/P1SC_H3K27ac_2_peaks.narrowPeak 
+INFO  @ 18 Sep 2026 11:53:15: [520 MB] #4 Write summits bed file... /Users/katiemoon/Documents/hc_epigenetics/results/peaks/P1SC_H3K27ac_2/P1SC_H3K27ac_2_summits.bed 
+INFO  @ 18 Sep 2026 11:53:15: [520 MB] Done! 

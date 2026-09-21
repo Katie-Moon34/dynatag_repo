@@ -1,0 +1,410 @@
+
+	Position file = /Users/katiemoon/Documents/hc_epigenetics/results/motifs/hc_enhancers/K4me1_retained_P21SC.bed
+	Genome = mm10
+	Output Directory = /Users/katiemoon/Documents/hc_epigenetics/results/motifs/enrichment/HC_enh_K4retained_vs_lost
+	Using actual sizes of regions (-size given)
+	Fragment size set to given
+	Will not run homer for de novo motifs
+	Using 6 CPUs
+	background position file: /Users/katiemoon/Documents/hc_epigenetics/results/motifs/hc_enhancers/K4me1_lost_P21SC.bed
+	Found mset for "mouse", will check against vertebrates motifs
+	Peak/BED file conversion summary:
+		BED/Header formatted lines: 821
+		peakfile formatted lines: 0
+
+	Peak File Statistics:
+		Total Peaks: 821
+		Redundant Peak IDs: 0
+		Peaks lacking information: 0 (need at least 5 columns per peak)
+		Peaks with misformatted coordinates: 0 (should be integer)
+		Peaks with misformatted strand: 0 (should be either +/- or 0/1)
+
+	Peak file looks good!
+
+	Peak/BED file conversion summary:
+		BED/Header formatted lines: 5376
+		peakfile formatted lines: 0
+	Max distance to merge: direct overlap required (-d given)
+	Calculating co-bound peaks relative to reference: /Users/katiemoon/Documents/hc_epigenetics/results/motifs/enrichment/HC_enh_K4retained_vs_lost/bg.clean.pos
+
+	Comparing peaks: (peakfile, overlapping peaks, logRatio(obs/expected), logP)
+		/Users/katiemoon/Documents/hc_epigenetics/results/motifs/enrichment/HC_enh_K4retained_vs_lost/target.clean..pos	0	-6.11	1.13
+
+	Co-bound by 0 peaks: 5376
+	Co-bound by 1 peaks: 0 (max: 0 effective total)
+	Custom genome sequence directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10//
+
+	Extracting sequences from directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10//
+	Extracting 385 sequences from chr1
+	Extracting 492 sequences from chr2
+	Extracting 209 sequences from chr3
+	Extracting 482 sequences from chr4
+	Extracting 450 sequences from chr5
+	Extracting 265 sequences from chr6
+	Extracting 423 sequences from chr7
+	Extracting 325 sequences from chr8
+	Extracting 403 sequences from chr9
+	Extracting 273 sequences from chr10
+	Extracting 541 sequences from chr11
+	Extracting 262 sequences from chr12
+	Extracting 264 sequences from chr13
+	Extracting 233 sequences from chr14
+	Extracting 280 sequences from chr15
+	Extracting 158 sequences from chr16
+	Extracting 284 sequences from chr17
+	Extracting 210 sequences from chr18
+	Extracting 236 sequences from chr19
+	Extracting 22 sequences from chrX
+
+	Not removing redundant sequences
+
+
+	Sequences processed:
+		Auto detected maximum sequence length of 273 bp
+		6197 total
+
+	Frequency Bins: 0.2 0.25 0.3 0.35 0.4 0.45 0.5 0.6 0.7 0.8
+	Freq	Bin	Count
+	0.25	1	3
+	0.3	2	26
+	0.35	3	156
+	0.4	4	506
+	0.45	5	984
+	0.5	6	1492
+	0.6	7	2401
+	0.7	8	504
+	0.8	9	121
+	10	10	4
+	Bin	# Targets	# Background	Background Weight
+	2	3	23	0.853
+	3	10	146	0.448
+	4	46	460	0.654
+	5	118	866	0.891
+	6	202	1290	1.024
+	7	360	2041	1.153
+	8	75	429	1.143
+	9	7	114	0.402
+	Normalizing lower order oligos using homer2
+
+	Reading input files...
+	6190 total sequences read
+	Autonormalization: 1-mers (4 total)
+		A	24.71%	24.69%	1.001
+		C	25.29%	25.31%	0.999
+		G	25.29%	25.31%	0.999
+		T	24.71%	24.69%	1.001
+	Autonormalization: 2-mers (16 total)
+		AA	6.77%	6.46%	1.047
+		CA	7.48%	7.75%	0.965
+		GA	6.32%	6.26%	1.010
+		TA	4.14%	4.21%	0.984
+		AC	5.16%	5.19%	0.994
+		CC	7.23%	7.20%	1.004
+		GC	6.60%	6.68%	0.988
+		TC	6.32%	6.26%	1.010
+		AG	8.09%	8.04%	1.007
+		CG	2.49%	2.33%	1.072
+		GG	7.23%	7.20%	1.004
+		TG	7.48%	7.75%	0.965
+		AT	4.70%	5.00%	0.940
+		CT	8.09%	8.04%	1.007
+		GT	5.16%	5.19%	0.994
+		TT	6.77%	6.46%	1.047
+	Autonormalization: 3-mers (64 total)
+	Normalization weights can be found in file: /Users/katiemoon/Documents/hc_epigenetics/results/motifs/enrichment/HC_enh_K4retained_vs_lost/seq.autonorm.tsv
+	Converging on autonormalization solution:
+	...............................................................................
+	Final normalization:	Autonormalization: 1-mers (4 total)
+		A	24.71%	24.71%	1.000
+		C	25.29%	25.29%	1.000
+		G	25.29%	25.29%	1.000
+		T	24.71%	24.71%	1.000
+	Autonormalization: 2-mers (16 total)
+		AA	6.77%	6.70%	1.009
+		CA	7.48%	7.53%	0.992
+		GA	6.32%	6.30%	1.003
+		TA	4.14%	4.16%	0.996
+		AC	5.16%	5.15%	1.002
+		CC	7.23%	7.22%	1.000
+		GC	6.60%	6.64%	0.994
+		TC	6.32%	6.30%	1.003
+		AG	8.09%	8.05%	1.005
+		CG	2.49%	2.48%	1.006
+		GG	7.23%	7.22%	1.000
+		TG	7.48%	7.53%	0.992
+		AT	4.70%	4.81%	0.978
+		CT	8.09%	8.05%	1.005
+		GT	5.16%	5.15%	1.002
+		TT	6.77%	6.70%	1.009
+	Autonormalization: 3-mers (64 total)
+	Finished preparing sequence/group files
+
+	----------------------------------------------------------
+	Known motif enrichment
+
+	Reading input files...
+	6190 total sequences read
+	472 motifs loaded
+	Cache length = 11180
+	Using binomial scoring
+	Checking enrichment of 472 motif(s)
+	|0%                                    50%                                  100%|
+	=================================================================================
+	Preparing HTML output with sequence logos...
+		1 of 472 (1e-17) Six2(Homeobox)/NephronProgenitor-Six2-ChIP-Seq(GSE39837)/Homer
+		2 of 472 (1e-13) KLF5(Zf)/LoVo-KLF5-ChIP-Seq(GSE49402)/Homer
+		3 of 472 (1e-11) KLF1(Zf)/HUDEP2-KLF1-CutnRun(GSE136251)/Homer
+		4 of 472 (1e-9) NF1-halfsite(CTF)/LNCaP-NF1-ChIP-Seq(Unpublished)/Homer
+		5 of 472 (1e-9) Six1(Homeobox)/Myoblast-Six1-ChIP-Chip(GSE20150)/Homer
+		6 of 472 (1e-9) PR(NR)/T47D-PR-ChIP-Seq(GSE31130)/Homer
+		7 of 472 (1e-9) Klf15(Zf)/Liver-Klf15-ChIP-Seq(GSE166083)/Homer
+		8 of 472 (1e-8) Foxo3(Forkhead)/U2OS-Foxo3-ChIP-Seq(E-MTAB-2701)/Homer
+		9 of 472 (1e-8) Sp2(Zf)/HEK293-Sp2.eGFP-ChIP-Seq(Encode)/Homer
+		10 of 472 (1e-8) FOXM1(Forkhead)/MCF7-FOXM1-ChIP-Seq(GSE72977)/Homer
+		11 of 472 (1e-8) Nkx2.1(Homeobox)/LungAC-Nkx2.1-ChIP-Seq(GSE43252)/Homer
+		12 of 472 (1e-7) KLF10(Zf)/HEK293-KLF10.GFP-ChIP-Seq(GSE58341)/Homer
+		13 of 472 (1e-7) Foxo1(Forkhead)/RAW-Foxo1-ChIP-Seq(Fan_et_al.)/Homer
+		14 of 472 (1e-7) EAR2(NR)/K562-NR2F6-ChIP-Seq(Encode)/Homer
+		15 of 472 (1e-7) Smad3(MAD)/NPC-Smad3-ChIP-Seq(GSE36673)/Homer
+		16 of 472 (1e-7) THRb(NR)/Liver-NR1A2-ChIP-Seq(GSE52613)/Homer
+		17 of 472 (1e-7) SOX1(HMG)/NPC-SOX1-ChIP-Seq(GSE138215)/Homer
+		18 of 472 (1e-7) Fra1(bZIP)/BT549-Fra1-ChIP-Seq(GSE46166)/Homer
+		19 of 472 (1e-7) Egr2(Zf)/Thymocytes-Egr2-ChIP-Seq(GSE34254)/Homer
+		20 of 472 (1e-7) Klf9(Zf)/GBM-Klf9-ChIP-Seq(GSE62211)/Homer
+		21 of 472 (1e-7) HIF-1b(HLH)/T47D-HIF1b-ChIP-Seq(GSE59937)/Homer
+		22 of 472 (1e-6) Atf3(bZIP)/GBM-ATF3-ChIP-Seq(GSE33912)/Homer
+		23 of 472 (1e-6) Sp5(Zf)/mES-Sp5.Flag-ChIP-Seq(GSE72989)/Homer
+		24 of 472 (1e-6) MRE(NR)/Neuro2A-NR3C2-ChIPnexus(GSE115417)/Homer
+		25 of 472 (1e-6) ISRE(IRF)/ThioMac-LPS-Expression(GSE23622)/Homer
+		26 of 472 (1e-6) BATF(bZIP)/Th17-BATF-ChIP-Seq(GSE39756)/Homer
+		27 of 472 (1e-6) KLF6(Zf)/PDAC-KLF6-ChIP-Seq(GSE64557)/Homer
+		28 of 472 (1e-6) COUP-TFII(NR)/Artia-Nr2f2-ChIP-Seq(GSE46497)/Homer
+		29 of 472 (1e-6) TRPS1(Zf)/MCF7-TRPS1-ChIP-Seq(GSE107013)/Homer
+		30 of 472 (1e-6) Fos(bZIP)/TSC-Fos-ChIP-Seq(GSE110950)/Homer
+		31 of 472 (1e-6) Pitx1(Homeobox)/Chicken-Pitx1-ChIP-Seq(GSE38910)/Homer
+		32 of 472 (1e-6) Sox6(HMG)/Myotubes-Sox6-ChIP-Seq(GSE32627)/Homer
+		33 of 472 (1e-6) ZNF416(Zf)/HEK293-ZNF416.GFP-ChIP-Seq(GSE58341)/Homer
+		34 of 472 (1e-6) Ets1-distal(ETS)/CD4+-PolII-ChIP-Seq(Barski_et_al.)/Homer
+		35 of 472 (1e-6) GRHL2(CP2)/HBE-GRHL2-ChIP-Seq(GSE46194)/Homer
+		36 of 472 (1e-6) Nkx3.1(Homeobox)/LNCaP-Nkx3.1-ChIP-Seq(GSE28264)/Homer
+		37 of 472 (1e-6) Sox21(HMG)/ESC-SOX21-ChIP-Seq(GSE110505)/Homer
+		38 of 472 (1e-5) COUP-TFII(NR)/K562-NR2F1-ChIP-Seq(Encode)/Homer
+		39 of 472 (1e-5) RARa(NR)/K562-RARa-ChIP-Seq(Encode)/Homer
+		40 of 472 (1e-5) Six4(Homeobox)/MCF7-SIX4-ChIP-Seq(Encode)/Homer
+		41 of 472 (1e-5) Sox10(HMG)/SciaticNerve-Sox3-ChIP-Seq(GSE35132)/Homer
+		42 of 472 (1e-5) Sox3(HMG)/NPC-Sox3-ChIP-Seq(GSE33059)/Homer
+		43 of 472 (1e-5) ZNF341(Zf)/EBV-ZNF341-ChIP-Seq(GSE113194)/Homer
+		44 of 472 (1e-5) Egr1(Zf)/K562-Egr1-ChIP-Seq(GSE32465)/Homer
+		45 of 472 (1e-5) Fra2(bZIP)/Striatum-Fra2-ChIP-Seq(GSE43429)/Homer
+		46 of 472 (1e-5) HRE(HSF)/Striatum-HSF1-ChIP-Seq(GSE38000)/Homer
+		47 of 472 (1e-5) Sp1(Zf)/Promoter/Homer
+		48 of 472 (1e-5) FOXK1(Forkhead)/HEK293-FOXK1-ChIP-Seq(GSE51673)/Homer
+		49 of 472 (1e-5) ERG(ETS)/VCaP-ERG-ChIP-Seq(GSE14097)/Homer
+		50 of 472 (1e-5) KLF3(Zf)/MEF-Klf3-ChIP-Seq(GSE44748)/Homer
+		51 of 472 (1e-5) LEF1(HMG)/H1-LEF1-ChIP-Seq(GSE64758)/Homer
+		52 of 472 (1e-5) KLF14(Zf)/HEK293-KLF14.GFP-ChIP-Seq(GSE58341)/Homer
+		53 of 472 (1e-5) Foxa2(Forkhead)/Liver-Foxa2-ChIP-Seq(GSE25694)/Homer
+		54 of 472 (1e-5) AP-1(bZIP)/ThioMac-PU.1-ChIP-Seq(GSE21512)/Homer
+		55 of 472 (1e-5) IRF3(IRF)/BMDM-Irf3-ChIP-Seq(GSE67343)/Homer
+		56 of 472 (1e-5) Npas4(bHLH)/Neuron-Npas4-ChIP-Seq(GSE127793)/Homer
+		57 of 472 (1e-5) PRDM1(Zf)/Hela-PRDM1-ChIP-Seq(GSE31477)/Homer
+		58 of 472 (1e-5) TEAD1(TEAD)/HepG2-TEAD1-ChIP-Seq(Encode)/Homer
+		59 of 472 (1e-5) Arnt:Ahr(bHLH)/MCF7-Arnt-ChIP-Seq(Lo_et_al.)/Homer
+		60 of 472 (1e-5) Erra(NR)/HepG2-Erra-ChIP-Seq(GSE31477)/Homer
+		61 of 472 (1e-5) Nanog(Homeobox)/mES-Nanog-ChIP-Seq(GSE11724)/Homer
+		62 of 472 (1e-5) AR-halfsite(NR)/LNCaP-AR-ChIP-Seq(GSE27824)/Homer
+		63 of 472 (1e-5) Sox9(HMG)/Limb-SOX9-ChIP-Seq(GSE73225)/Homer
+		64 of 472 (1e-5) STAT4(Stat)/CD4-Stat4-ChIP-Seq(GSE22104)/Homer
+		65 of 472 (1e-5) FOXK2(Forkhead)/U2OS-FOXK2-ChIP-Seq(E-MTAB-2204)/Homer
+		66 of 472 (1e-5) FOXA1(Forkhead)/LNCAP-FOXA1-ChIP-Seq(GSE27824)/Homer
+		67 of 472 (1e-4) ZEB2(Zf)/SNU398-ZEB2-ChIP-Seq(GSE103048)/Homer
+		68 of 472 (1e-4) ZBTB38(Zf)/Hela-ZBTB38-ChIP-seq(GSE108618)/Homer
+		69 of 472 (1e-4) BMYB(HTH)/Hela-BMYB-ChIP-Seq(GSE27030)/Homer
+		70 of 472 (1e-4) TEAD4(TEA)/Tropoblast-Tead4-ChIP-Seq(GSE37350)/Homer
+		71 of 472 (1e-4) Sox15(HMG)/CPA-Sox15-ChIP-Seq(GSE62909)/Homer
+		72 of 472 (1e-4) Stat3+il21(Stat)/CD4-Stat3-ChIP-Seq(GSE19198)/Homer
+		73 of 472 (1e-4) AP-2alpha(AP2)/Hela-AP2alpha-ChIP-Seq(GSE31477)/Homer
+		74 of 472 (1e-4) TEAD3(TEA)/HepG2-TEAD3-ChIP-Seq(Encode)/Homer
+		75 of 472 (1e-4) Etv2(ETS)/ES-ER71-ChIP-Seq(GSE59402)/Homer
+		76 of 472 (1e-4) Nkx2.5(Homeobox)/HL1-Nkx2.5.biotin-ChIP-Seq(GSE21529)/Homer
+		77 of 472 (1e-4) FOXA1(Forkhead)/MCF7-FOXA1-ChIP-Seq(GSE26831)/Homer
+		78 of 472 (1e-4) FoxL2(Forkhead)/Ovary-FoxL2-ChIP-Seq(GSE60858)/Homer
+		79 of 472 (1e-4) Mixl1(Homeobox)/EpiBlast-Mixl1-ChIP-seq(GSE161164)/Homer
+		80 of 472 (1e-4) NFIL3(bZIP)/HepG2-NFIL3-ChIP-Seq(Encode)/Homer
+		81 of 472 (1e-4) MITF(bHLH)/MastCells-MITF-ChIP-Seq(GSE48085)/Homer
+		82 of 472 (1e-4) Klf4(Zf)/mES-Klf4-ChIP-Seq(GSE11431)/Homer
+		83 of 472 (1e-4) ETV4(ETS)/HepG2-ETV4-ChIP-Seq(ENCODE)/Homer
+		84 of 472 (1e-4) RORgt(NR)/EL4-RORgt.Flag-ChIP-Seq(GSE56019)/Homer
+		85 of 472 (1e-4) RORgt(NR)/EL4-RORgt.Flag-ChIP-Seq(GSE56019)/Homer
+		86 of 472 (1e-4) FOXP1(Forkhead)/H9-FOXP1-ChIP-Seq(GSE31006)/Homer
+		87 of 472 (1e-4) Znf263(Zf)/K562-Znf263-ChIP-Seq(GSE31477)/Homer
+		88 of 472 (1e-4) Atf7(bZIP)/3T3L1-Atf7-ChIP-Seq(GSE56872)/Homer
+		89 of 472 (1e-4) Eomes(T-box)/H9-Eomes-ChIP-Seq(GSE26097)/Homer
+		90 of 472 (1e-4) CRX(Homeobox)/Retina-Crx-ChIP-Seq(GSE20012)/Homer
+		91 of 472 (1e-4) NFAT:AP1(RHD,bZIP)/Jurkat-NFATC1-ChIP-Seq(Jolma_et_al.)/Homer
+		92 of 472 (1e-4) IRF1(IRF)/PBMC-IRF1-ChIP-Seq(GSE43036)/Homer
+		93 of 472 (1e-4) Jun-AP1(bZIP)/K562-cJun-ChIP-Seq(GSE31477)/Homer
+		94 of 472 (1e-4) Foxf1(Forkhead)/Lung-Foxf1-ChIP-Seq(GSE77951)/Homer
+		95 of 472 (1e-4) Fli1(ETS)/CD8-FLI-ChIP-Seq(GSE20898)/Homer
+		96 of 472 (1e-4) CHR(?)/Hela-CellCycle-Expression/Homer
+		97 of 472 (1e-4) JunB(bZIP)/DendriticCells-Junb-ChIP-Seq(GSE36099)/Homer
+		98 of 472 (1e-4) IRF2(IRF)/Erythroblas-IRF2-ChIP-Seq(GSE36985)/Homer
+		99 of 472 (1e-4) Tcf7(HMG)/GM12878-TCF7-ChIP-Seq(Encode)/Homer
+		100 of 472 (1e-4) Zac1(Zf)/Neuro2A-Plagl1-ChIP-Seq(GSE75942)/Homer
+		101 of 472 (1e-4) Tlx?(NR)/NPC-H3K4me1-ChIP-Seq(GSE16256)/Homer
+		102 of 472 (1e-4) RORa(NR)/Liver-Rora-ChIP-Seq(GSE101115)/Homer
+		103 of 472 (1e-4) EWS:FLI1-fusion(ETS)/SK_N_MC-EWS:FLI1-ChIP-Seq(SRA014231)/Homer
+		104 of 472 (1e-4) ZNF711(Zf)/SHSY5Y-ZNF711-ChIP-Seq(GSE20673)/Homer
+		105 of 472 (1e-4) AMYB(HTH)/Testes-AMYB-ChIP-Seq(GSE44588)/Homer
+		106 of 472 (1e-4) WT1(Zf)/Kidney-WT1-ChIP-Seq(GSE90016)/Homer
+		107 of 472 (1e-4) CDX4(Homeobox)/ZebrafishEmbryos-Cdx4.Myc-ChIP-Seq(GSE48254)/Homer
+		108 of 472 (1e-4) Fox:Ebox(Forkhead,bHLH)/Panc1-Foxa2-ChIP-Seq(GSE47459)/Homer
+		109 of 472 (1e-4) GATA(Zf),IR3/iTreg-Gata3-ChIP-Seq(GSE20898)/Homer
+		110 of 472 (1e-4) Gata4(Zf)/Heart-Gata4-ChIP-Seq(GSE35151)/Homer
+		111 of 472 (1e-4) SF1(NR)/H295R-Nr5a1-ChIP-Seq(GSE44220)/Homer
+		112 of 472 (1e-3) EBF1(EBF)/Near-E2A-ChIP-Seq(GSE21512)/Homer
+		113 of 472 (1e-3) Fosl2(bZIP)/3T3L1-Fosl2-ChIP-Seq(GSE56872)/Homer
+		114 of 472 (1e-3) ZEB1(Zf)/PDAC-ZEB1-ChIP-Seq(GSE64557)/Homer
+		115 of 472 (1e-3) IRF8(IRF)/BMDM-IRF8-ChIP-Seq(GSE77884)/Homer
+		116 of 472 (1e-3) Atf1(bZIP)/K562-ATF1-ChIP-Seq(GSE31477)/Homer
+		117 of 472 (1e-3) HOXB13(Homeobox)/ProstateTumor-HOXB13-ChIP-Seq(GSE56288)/Homer
+		118 of 472 (1e-3) ZBED2(Zf)/SUIT2-ZBED2.HA-ChIP-Seq(GSE141606)/Homer
+		119 of 472 (1e-3) DMRT1(DM)/Testis-DMRT1-ChIP-Seq(GSE64892)/Homer
+		120 of 472 (1e-3) ZNF189(Zf)/HEK293-ZNF189.GFP-ChIP-Seq(GSE58341)/Homer
+		121 of 472 (1e-3) Tbet(T-box)/CD8-Tbet-ChIP-Seq(GSE33802)/Homer
+		122 of 472 (1e-3) TFE3(bHLH)/MEF-TFE3-ChIP-Seq(GSE75757)/Homer
+		123 of 472 (1e-3) MYNN(Zf)/HEK293-MYNN.eGFP-ChIP-Seq(Encode)/Homer
+		124 of 472 (1e-3) GABPA(ETS)/Jurkat-GABPa-ChIP-Seq(GSE17954)/Homer
+		125 of 472 (1e-3) PRDM10(Zf)/HEK293-PRDM10.eGFP-ChIP-Seq(Encode)/Homer
+		126 of 472 (1e-3) Stat3(Stat)/mES-Stat3-ChIP-Seq(GSE11431)/Homer
+		127 of 472 (1e-3) HLF(bZIP)/HSC-HLF.Flag-ChIP-Seq(GSE69817)/Homer
+		128 of 472 (1e-3) Phox2a(Homeobox)/Neuron-Phox2a-ChIP-Seq(GSE31456)/Homer
+		129 of 472 (1e-3) Lhx6/Neurons-Lhx6-ChIP-seq(GSE85704)/Homer
+		130 of 472 (1e-3) Atf2(bZIP)/3T3L1-Atf2-ChIP-Seq(GSE56872)/Homer
+		131 of 472 (1e-3) Usf2(bHLH)/C2C12-Usf2-ChIP-Seq(GSE36030)/Homer
+		132 of 472 (1e-3) PU.1-IRF(ETS:IRF)/Bcell-PU.1-ChIP-Seq(GSE21512)/Homer
+		133 of 472 (1e-3) Hoxa9(Homeobox)/ChickenMSG-Hoxa9.Flag-ChIP-Seq(GSE86088)/Homer
+		134 of 472 (1e-3) EBF(EBF)/proBcell-EBF-ChIP-Seq(GSE21978)/Homer
+		135 of 472 (1e-3) ERb(NR),IR3/Ovary-ERb-ChIP-Seq(GSE203391)/Homer
+		136 of 472 (1e-3) Mef2c(MADS)/GM12878-Mef2c-ChIP-Seq(GSE32465)/Homer
+		137 of 472 (1e-3) Tbr1(T-box)/Cortex-Tbr1-ChIP-Seq(GSE71384)/Homer
+		138 of 472 (1e-3) ZNF467(Zf)/HEK293-ZNF467.GFP-ChIP-Seq(GSE58341)/Homer
+		139 of 472 (1e-3) AP-2gamma(AP2)/MCF7-TFAP2C-ChIP-Seq(GSE21234)/Homer
+		140 of 472 (1e-3) RORg(NR)/Liver-Rorc-ChIP-Seq(GSE101115)/Homer
+		141 of 472 (1e-3) GSC(Homeobox)/FrogEmbryos-GSC-ChIP-Seq(DRA000576)/Homer
+		142 of 472 (1e-3) FoxD3(forkhead)/ZebrafishEmbryo-Foxd3.biotin-ChIP-seq(GSE106676)/Homer
+		143 of 472 (1e-3) Rfx6(HTH)/Min6b1-Rfx6.HA-ChIP-Seq(GSE62844)/Homer
+		144 of 472 (1e-3) ZNF692(Zf)/HEK293-ZNF692.GFP-ChIP-Seq(GSE58341)/Homer
+		145 of 472 (1e-3) Maz(Zf)/HepG2-Maz-ChIP-Seq(GSE31477)/Homer
+		146 of 472 (1e-3) NFkB2-p52(RHD)/U266-NFKB2-ChIP-seq(GSE230466)/Homer
+		147 of 472 (1e-3) Mef2b(MADS)/HEK293-Mef2b.V5-ChIP-Seq(GSE67450)/Homer
+		148 of 472 (1e-3) Hoxa11(Homeobox)/ChickenMSG-Hoxa11.Flag-ChIP-Seq(GSE86088)/Homer
+		149 of 472 (1e-3) ZNF264(Zf)/HEK293-ZNF264.GFP-ChIP-Seq(GSE58341)/Homer
+		150 of 472 (1e-3) GATA3(Zf)/iTreg-Gata3-ChIP-Seq(GSE20898)/Homer
+		151 of 472 (1e-3) MYRF(MYRF)/CFPAC1-MYRF-ChIP-Seq(GSE145627)/Homer
+		152 of 472 (1e-3) SPDEF(ETS)/VCaP-SPDEF-ChIP-Seq(SRA014231)/Homer
+		153 of 472 (1e-3) PPARa(NR),DR1/Liver-Ppara-ChIP-Seq(GSE47954)/Homer
+		154 of 472 (1e-3) EKLF(Zf)/Erythrocyte-Klf1-ChIP-Seq(GSE20478)/Homer
+		155 of 472 (1e-3) HIF2a(bHLH)/785_O-HIF2a-ChIP-Seq(GSE34871)/Homer
+		156 of 472 (1e-3) Mef2d(MADS)/Retina-Mef2d-ChIP-Seq(GSE61391)/Homer
+		157 of 472 (1e-3) OCT:OCT(POU,Homeobox)/NPC-OCT6-ChIP-Seq(GSE43916)/Homer
+		158 of 472 (1e-3) Tbx5(T-box)/HL1-Tbx5.biotin-ChIP-Seq(GSE21529)/Homer
+		159 of 472 (1e-3) FXR(NR),ER2/Liver-FXR-ChIP-Seq(GSE133700)/Homer
+		160 of 472 (1e-3) Nkx6.1(Homeobox)/Islet-Nkx6.1-ChIP-Seq(GSE40975)/Homer
+		161 of 472 (1e-3) KLF17(Zf)/2cell-Klf17-CutnTag(GSE211845)/Homer
+		162 of 472 (1e-3) E2F4(E2F)/K562-E2F4-ChIP-Seq(GSE31477)/Homer
+		163 of 472 (1e-3) CREB5(bZIP)/LNCaP-CREB5.V5-ChIP-Seq(GSE137775)/Homer
+		164 of 472 (1e-3) Nr5a2(NR)/Pancreas-LRH1-ChIP-Seq(GSE34295)/Homer
+		165 of 472 (1e-3) Barx1(Homeobox)/Stomach-Barx1.3xFlag-ChIP-Seq(GSE69483)/Homer
+		166 of 472 (1e-3) BMAL1(bHLH)/Liver-Bmal1-ChIP-Seq(GSE39860)/Homer
+		167 of 472 (1e-3) TEAD(TEA)/Fibroblast-PU.1-ChIP-Seq(Unpublished)/Homer
+		168 of 472 (1e-3) Isl1(Homeobox)/Neuron-Isl1-ChIP-Seq(GSE31456)/Homer
+		169 of 472 (1e-2) HINFP(Zf)/K562-HINFP.eGFP-ChIP-Seq(Encode)/Homer
+		170 of 472 (1e-2) MyoG(bHLH)/C2C12-MyoG-ChIP-Seq(GSE36024)/Homer
+		171 of 472 (1e-2) TATA-Box(TBP)/Promoter/Homer
+		172 of 472 (1e-2) ETS1(ETS)/Jurkat-ETS1-ChIP-Seq(GSE17954)/Homer
+		173 of 472 (1e-2) NFY(CCAAT)/Promoter/Homer
+		174 of 472 (1e-2) Nkx2.2(Homeobox)/NPC-Nkx2.2-ChIP-Seq(GSE61673)/Homer
+		175 of 472 (1e-2) ELF3(ETS)/PDAC-ELF3-ChIP-Seq(GSE64557)/Homer
+		176 of 472 (1e-2) Hoxa13(Homeobox)/ChickenMSG-Hoxa13.Flag-ChIP-Seq(GSE86088)/Homer
+		177 of 472 (1e-2) Elk4(ETS)/Hela-Elk4-ChIP-Seq(GSE31477)/Homer
+		178 of 472 (1e-2) RXR(NR),DR1/3T3L1-RXR-ChIP-Seq(GSE13511)/Homer
+		179 of 472 (1e-2) Mef2a(MADS)/HL1-Mef2a.biotin-ChIP-Seq(GSE21529)/Homer
+		180 of 472 (1e-2) ETV1(ETS)/GIST48-ETV1-ChIP-Seq(GSE22441)/Homer
+		181 of 472 (1e-2) Cdx2(Homeobox)/mES-Cdx2-ChIP-Seq(GSE14586)/Homer
+		182 of 472 (1e-2) MyoD(bHLH)/Myotube-MyoD-ChIP-Seq(GSE21614)/Homer
+		183 of 472 (1e-2) NFATC2(RHD)/Islets-NFATC2-ChIP-Seq(GSE158496)/Homer
+		184 of 472 (1e-2) bHLHE40(bHLH)/HepG2-BHLHE40-ChIP-Seq(GSE31477)/Homer
+		185 of 472 (1e-2) Zfp57(Zf)/H1-ZFP57.HA-ChIP-Seq(GSE115387)/Homer
+		186 of 472 (1e-2) Smad4(MAD)/ESC-SMAD4-ChIP-Seq(GSE29422)/Homer
+		187 of 472 (1e-2) PRDM15(Zf)/ESC-Prdm15-ChIP-Seq(GSE73694)/Homer
+		188 of 472 (1e-2) Myf5(bHLH)/GM-Myf5-ChIP-Seq(GSE24852)/Homer
+		189 of 472 (1e-2) Pbx3(Homeobox)/GM12878-PBX3-ChIP-Seq(GSE32465)/Homer
+		190 of 472 (1e-2) NPAS2(bHLH)/Liver-NPAS2-ChIP-Seq(GSE39860)/Homer
+		191 of 472 (1e-2) ARE(NR)/LNCAP-AR-ChIP-Seq(GSE27824)/Homer
+		192 of 472 (1e-2) Zic2(Zf)/ESC-Zic2-ChIP-Seq(SRP197560)/Homer
+		193 of 472 (1e-2) ZNF143|STAF(Zf)/CUTLL-ZNF143-ChIP-Seq(GSE29600)/Homer
+		194 of 472 (1e-2) Hand2(bHLH)/Mesoderm-Hand2-ChIP-Seq(GSE61475)/Homer
+		195 of 472 (1e-2) EHF(ETS)/LoVo-EHF-ChIP-Seq(GSE49402)/Homer
+		196 of 472 (1e-2) JunD(bZIP)/K562-JunD-ChIP-Seq/Homer
+		197 of 472 (1e-2) p63(p53)/Keratinocyte-p63-ChIP-Seq(GSE17611)/Homer
+		198 of 472 (1e-2) CEBP:AP1(bZIP)/ThioMac-CEBPb-ChIP-Seq(GSE21512)/Homer
+		199 of 472 (1e-2) c-Jun-CRE(bZIP)/K562-cJun-ChIP-Seq(GSE31477)/Homer
+		200 of 472 (1e-2) ELF5(ETS)/T47D-ELF5-ChIP-Seq(GSE30407)/Homer
+		201 of 472 (1e-2) Smad2(MAD)/ES-SMAD2-ChIP-Seq(GSE29422)/Homer
+		202 of 472 (1e-2) Sox17(HMG)/Endoderm-Sox17-ChIP-Seq(GSE61475)/Homer
+		203 of 472 (1e-2) STAT6(Stat)/CD4-Stat6-ChIP-Seq(GSE22104)/Homer
+		204 of 472 (1e-2) MafA(bZIP)/Islet-MafA-ChIP-Seq(GSE30298)/Homer
+		205 of 472 (1e-2) Foxa3(Forkhead)/Liver-Foxa3-ChIP-Seq(GSE77670)/Homer
+		206 of 472 (1e-2) Hoxc6(Homeobox)/EB-Hoxc6.iFlag-ChIP-Seq(GSE142377)/Homer
+		207 of 472 (1e-2) E2F6(E2F)/Hela-E2F6-ChIP-Seq(GSE31477)/Homer
+		208 of 472 (1e-2) Tbx21(T-box)/GM12878-TBX21-ChIP-Seq(Encode)/Homer
+		209 of 472 (1e-2) PAX5(Paired,Homeobox)/GM12878-PAX5-ChIP-Seq(GSE32465)/Homer
+		210 of 472 (1e-2) STAT6(Stat)/Macrophage-Stat6-ChIP-Seq(GSE38377)/Homer
+		211 of 472 (1e-2) HRE(HSF)/HepG2-HSF1-ChIP-Seq(GSE31477)/Homer
+		212 of 472 (1e-2) Otx2(Homeobox)/EpiLC-Otx2-ChIP-Seq(GSE56098)/Homer
+		213 of 472 (1e-2) ZNF652/HepG2-ZNF652.Flag-ChIP-Seq(Encode)/Homer
+		214 of 472 (1e-2) X-box(HTH)/NPC-H3K4me1-ChIP-Seq(GSE16256)/Homer
+		215 of 472 (1e-2) NF1(CTF)/LNCAP-NF1-ChIP-Seq(Unpublished)/Homer
+		216 of 472 (1e-2) Brachyury(T-box)/Mesoendoderm-Brachyury-ChIP-exo(GSE54963)/Homer
+		217 of 472 (1e-2) GRE(NR),IR3/RAW264.7-GRE-ChIP-Seq(Unpublished)/Homer
+		218 of 472 (1e-2) ZBTB9(Zf)/HEK293T-ZBTB9-ChIP-Seq(GSE251687)/Homer
+		219 of 472 (1e-2) PPARE(NR),DR1/3T3L1-Pparg-ChIP-Seq(GSE13511)/Homer
+		220 of 472 (1e-2) NPAS(bHLH)/Liver-NPAS-ChIP-Seq(GSE39860)/Homer
+		221 of 472 (1e-2) NFAT(RHD)/Jurkat-NFATC1-ChIP-Seq(Jolma_et_al.)/Homer
+		222 of 472 (1e-2) Pknox1(Homeobox)/ES-Prep1-ChIP-Seq(GSE63282)/Homer
+		223 of 472 (1e-2) p53(p53)/mES-cMyc-ChIP-Seq(GSE11431)/Homer
+		224 of 472 (1e-2) Hoxc13(Homeobox)/EB-Hoxc13.HA-ChIP-Seq(GSE142377)/Homer
+		225 of 472 (1e-2) Foxh1(Forkhead)/hESC-FOXH1-ChIP-Seq(GSE29422)/Homer
+		226 of 472 (1e-2) DMRT6(DM)/Testis-DMRT6-ChIP-Seq(GSE60440)/Homer
+		227 of 472 (1e-2) LHX9(Homeobox)/Hct116-LHX9.V5-ChIP-Seq(GSE116822)/Homer
+		228 of 472 (1e-2) Zfp809(Zf)/ES-Zfp809-ChIP-Seq(GSE70799)/Homer
+		229 of 472 (1e-2) EBF2(EBF)/BrownAdipose-EBF2-ChIP-Seq(GSE97114)/Homer
+		230 of 472 (1e-2) USF1(bHLH)/GM12878-Usf1-ChIP-Seq(GSE32465)/Homer
+		231 of 472 (1e-2) Gfi1b(Zf)/HPC7-Gfi1b-ChIP-Seq(GSE22178)/Homer
+		232 of 472 (1e-2) EWS:ERG-fusion(ETS)/CADO_ES1-EWS:ERG-ChIP-Seq(SRA014231)/Homer
+		233 of 472 (1e-2) Bcl6(Zf)/Liver-Bcl6-ChIP-Seq(GSE31578)/Homer
+		234 of 472 (1e-2) Mesp1(bHLH)/ESC-Mesp1-ChIP-Seq(GSE165102)/Homer
+		235 of 472 (1e-2) ZNF148(Zf)/MDAMB231-ZNF148-ChIP-Seq(GSE147020)/Homer
+		236 of 472 (1e-2) Oct4(POU,Homeobox)/mES-Oct4-ChIP-Seq(GSE11431)/Homer
+		237 of 472 (1e-2) Bapx1(Homeobox)/VertebralCol-Bapx1-ChIP-Seq(GSE36672)/Homer
+		238 of 472 (1e-2) Gata6(Zf)/HUG1N-GATA6-ChIP-Seq(GSE51936)/Homer
+		239 of 472 (1e-2) Elk1(ETS)/Hela-Elk1-ChIP-Seq(GSE31477)/Homer
+		240 of 472 (1e-2) HIC1(Zf)/Treg-ZBTB29-ChIP-Seq(GSE99889)/Homer
+		241 of 472 (1e-2) Prop1(Homeobox)/GHFT1-PROP1.biotin-ChIP-Seq(GSE77302)/Homer
+		242 of 472 (1e-2) MafB(bZIP)/BMM-Mafb-ChIP-Seq(GSE75722)/Homer
+		243 of 472 (1e-2) Tbx6(T-box)/ESC-Tbx6-ChIP-Seq(GSE93524)/Homer
+		244 of 472 (1e-2) T1ISRE(IRF)/ThioMac-Ifnb-Expression/Homer
+		245 of 472 (1e-2) SCL(bHLH)/HPC7-Scl-ChIP-Seq(GSE13511)/Homer
+		246 of 472 (1e-2) c-Myc(bHLH)/LNCAP-cMyc-ChIP-Seq(Unpublished)/Homer
+		247 of 472 (1e-2) E2A(bHLH),near_PU.1/Bcell-PU.1-ChIP-Seq(GSE21512)/Homer
+		248 of 472 (1e-2) Oct6(POU,Homeobox)/NPC-Pou3f1-ChIP-Seq(GSE35496)/Homer
+		249 of 472 (1e-2) bHLHE41(bHLH)/proB-Bhlhe41-ChIP-Seq(GSE93764)/Homer
+		250 of 472 (1e-2) NF1:FOXA1(CTF,Forkhead)/LNCAP-FOXA1-ChIP-Seq(GSE27824)/Homer
+		251 of 472 (1e-2) Snail1(Zf)/LS174T-SNAIL1.HA-ChIP-Seq(GSE127183)/Homer
+		252 of 472 (1e-2) GLIS3(Zf)/Thyroid-Glis3.GFP-ChIP-Seq(GSE103297)/Homer
+	Skipping...
+	Job finished - if results look good, please send beer to ..
+
+	Cleaning up tmp files...
+

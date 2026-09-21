@@ -1,0 +1,199 @@
+
+	Position file = /Users/katiemoon/Documents/hc_epigenetics/results/motifs/hc_enhancers/hc_enhancers.bed
+	Genome = mm10
+	Output Directory = /Users/katiemoon/Documents/hc_epigenetics/results/motifs/enrichment/HC_enh_vs_SC_enh
+	Using actual sizes of regions (-size given)
+	Fragment size set to given
+	Will not run homer for de novo motifs
+	Using 6 CPUs
+	background position file: /Users/katiemoon/Documents/hc_epigenetics/results/differential/SC_enhancers.bed
+	Found mset for "mouse", will check against vertebrates motifs
+	Peak/BED file conversion summary:
+		BED/Header formatted lines: 6197
+		peakfile formatted lines: 0
+
+	Peak File Statistics:
+		Total Peaks: 6197
+		Redundant Peak IDs: 0
+		Peaks lacking information: 0 (need at least 5 columns per peak)
+		Peaks with misformatted coordinates: 0 (should be integer)
+		Peaks with misformatted strand: 0 (should be either +/- or 0/1)
+
+	Peak file looks good!
+
+	Peak/BED file conversion summary:
+		BED/Header formatted lines: 9893
+		peakfile formatted lines: 0
+	4883 duplicate peak IDs out of 9893 total peaks
+	Max distance to merge: direct overlap required (-d given)
+	Calculating co-bound peaks relative to reference: /Users/katiemoon/Documents/hc_epigenetics/results/motifs/enrichment/HC_enh_vs_SC_enh/bg.clean.pos
+
+	Comparing peaks: (peakfile, overlapping peaks, logRatio(obs/expected), logP)
+		/Users/katiemoon/Documents/hc_epigenetics/results/motifs/enrichment/HC_enh_vs_SC_enh/target.clean..pos	0	-8.87	17.18
+
+	Co-bound by 0 peaks: 9893
+	Co-bound by 1 peaks: 0 (max: 0 effective total)
+	Custom genome sequence directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10//
+
+	Extracting sequences from directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10//
+	Extracting 1251 sequences from chr1
+	Extracting 1259 sequences from chr2
+	Extracting 1104 sequences from chr3
+	Extracting 1113 sequences from chr4
+	Extracting 975 sequences from chr5
+	Extracting 972 sequences from chr6
+	Extracting 761 sequences from chr7
+	Extracting 851 sequences from chr8
+	Extracting 766 sequences from chr9
+	Extracting 910 sequences from chr10
+	Extracting 823 sequences from chr11
+	Extracting 732 sequences from chr12
+	Extracting 768 sequences from chr13
+	Extracting 709 sequences from chr14
+	Extracting 674 sequences from chr15
+	Extracting 645 sequences from chr16
+	Extracting 579 sequences from chr17
+	Extracting 621 sequences from chr18
+	Extracting 336 sequences from chr19
+	Extracting 241 sequences from chrX
+
+	Not removing redundant sequences
+
+
+	Sequences processed:
+		Auto detected maximum sequence length of 246 bp
+		16090 total
+
+	Frequency Bins: 0.2 0.25 0.3 0.35 0.4 0.45 0.5 0.6 0.7 0.8
+	Freq	Bin	Count
+	0.25	1	3
+	0.3	2	26
+	0.35	3	192
+	0.4	4	1389
+	0.45	5	4588
+	0.5	6	5151
+	0.6	7	4097
+	0.7	8	519
+	0.8	9	121
+	10	10	4
+	Bin	# Targets	# Background	Background Weight
+	3	156	36	7.094
+	4	506	883	0.938
+	5	984	3604	0.447
+	6	1492	3659	0.668
+	7	2401	1696	2.318
+	8	504	15	55.007
+	Normalizing lower order oligos using homer2
+
+	Reading input files...
+	15936 total sequences read
+	Autonormalization: 1-mers (4 total)
+		A	25.25%	25.63%	0.985
+		C	24.75%	24.37%	1.016
+		G	24.75%	24.37%	1.016
+		T	25.25%	25.63%	0.985
+	Autonormalization: 2-mers (16 total)
+		AA	6.82%	7.25%	0.940
+		CA	7.70%	7.84%	0.982
+		GA	6.26%	6.37%	0.982
+		TA	4.45%	4.15%	1.073
+		AC	5.21%	5.21%	1.000
+		CC	6.91%	6.86%	1.008
+		GC	6.39%	5.94%	1.075
+		TC	6.26%	6.37%	0.982
+		AG	7.98%	8.16%	0.978
+		CG	2.16%	1.51%	1.427
+		GG	6.91%	6.86%	1.008
+		TG	7.70%	7.84%	0.982
+		AT	5.24%	5.00%	1.047
+		CT	7.98%	8.16%	0.978
+		GT	5.21%	5.21%	1.000
+		TT	6.82%	7.25%	0.940
+	Autonormalization: 3-mers (64 total)
+	Normalization weights can be found in file: /Users/katiemoon/Documents/hc_epigenetics/results/motifs/enrichment/HC_enh_vs_SC_enh/seq.autonorm.tsv
+	Converging on autonormalization solution:
+	...............................................................................
+	Final normalization:	Autonormalization: 1-mers (4 total)
+		A	25.25%	25.39%	0.994
+		C	24.75%	24.61%	1.006
+		G	24.75%	24.61%	1.006
+		T	25.25%	25.39%	0.994
+	Autonormalization: 2-mers (16 total)
+		AA	6.82%	7.05%	0.967
+		CA	7.70%	7.81%	0.987
+		GA	6.26%	6.33%	0.988
+		TA	4.45%	4.20%	1.062
+		AC	5.21%	5.22%	0.997
+		CC	6.91%	6.90%	1.002
+		GC	6.39%	6.16%	1.037
+		TC	6.26%	6.33%	0.988
+		AG	7.98%	8.09%	0.987
+		CG	2.16%	1.81%	1.188
+		GG	6.91%	6.90%	1.002
+		TG	7.70%	7.81%	0.987
+		AT	5.24%	5.03%	1.041
+		CT	7.98%	8.09%	0.987
+		GT	5.21%	5.22%	0.997
+		TT	6.82%	7.05%	0.967
+	Autonormalization: 3-mers (64 total)
+	Finished preparing sequence/group files
+
+	----------------------------------------------------------
+	Known motif enrichment
+
+	Reading input files...
+	15936 total sequences read
+	472 motifs loaded
+	Cache length = 11180
+	Using binomial scoring
+	Checking enrichment of 472 motif(s)
+	|0%                                    50%                                  100%|
+	=================================================================================
+	Preparing HTML output with sequence logos...
+		1 of 472 (1e-596) CTCF(Zf)/CD4+-CTCF-ChIP-Seq(Barski_et_al.)/Homer
+		2 of 472 (1e-541) BORIS(Zf)/K562-CTCFL-ChIP-Seq(GSE32465)/Homer
+		3 of 472 (1e-498) POU4F3(POU,Homeobox)/MEF-Pou4f3-ChIP-Seq(GSE150279)/Homer
+		4 of 472 (1e-270) Pit1+1bp(Homeobox)/GCrat-Pit1-ChIP-Seq(GSE58009)/Homer
+		5 of 472 (1e-121) OCT:OCT(POU,Homeobox,IR1)/NPC-Brn2-ChIP-Seq(GSE35496)/Homer
+		6 of 472 (1e-82) HNF1b(Homeobox)/PDAC-HNF1B-ChIP-Seq(GSE64557)/Homer
+		7 of 472 (1e-46) CTCF-SatelliteElement(Zf?)/CD4+-CTCF-ChIP-Seq(Barski_et_al.)/Homer
+		8 of 472 (1e-44) OCT:OCT-short(POU,Homeobox)/NPC-OCT6-ChIP-Seq(GSE43916)/Homer
+		9 of 472 (1e-42) Hnf1(Homeobox)/Liver-Foxa2-Chip-Seq(GSE25694)/Homer
+		10 of 472 (1e-32) Brn2(POU,Homeobox)/NPC-Brn2-ChIP-Seq(GSE35496)/Homer
+		11 of 472 (1e-11) NeuroD1(bHLH)/Islet-NeuroD1-ChIP-Seq(GSE30298)/Homer
+		12 of 472 (1e-10) Hoxd9(Homeobox)/EB-Hoxd9.HA-ChIP-Seq(GSE142377)/Homer
+		13 of 472 (1e-10) Pax7(Paired,Homeobox),longest/Myoblast-Pax7-ChIP-Seq(GSE25064)/Homer
+		14 of 472 (1e-10) Pax7(Paired,Homeobox)/Myoblast-Pax7-ChIP-Seq(GSE25064)/Homer
+		15 of 472 (1e-8) CUX1(Homeobox)/K562-CUX1-ChIP-Seq(GSE92882)/Homer
+		16 of 472 (1e-7) MyoD(bHLH)/Myotube-MyoD-ChIP-Seq(GSE21614)/Homer
+		17 of 472 (1e-7) Dlx3(Homeobox)/Kerainocytes-Dlx3-ChIP-Seq(GSE89884)/Homer
+		18 of 472 (1e-7) Atoh7(bHLH)/Retina-Atoh7-CutnRun(GSE156756)/Homer
+		19 of 472 (1e-6) Ronin(THAP)/ES-Thap11-ChIP-Seq(GSE51522)/Homer
+		20 of 472 (1e-5) Sp1(Zf)/Promoter/Homer
+		21 of 472 (1e-5) E2F1(E2F)/Hela-E2F1-ChIP-Seq(GSE22478)/Homer
+		22 of 472 (1e-4) Atoh1(bHLH)/Cerebellum-Atoh1-ChIP-Seq(GSE22111)/Homer
+		23 of 472 (1e-4) Pit1(Homeobox)/GCrat-Pit1-ChIP-Seq(GSE58009)/Homer
+		24 of 472 (1e-4) c-Myc(bHLH)/LNCAP-cMyc-ChIP-Seq(Unpublished)/Homer
+		25 of 472 (1e-4) Ascl1(bHLH)/NeuralTubes-Ascl1-ChIP-Seq(GSE55840)/Homer
+		26 of 472 (1e-4) Hoxc10(Homeobox)/EB-Hoxc10.iFlag-ChIP-Seq(GSE142377)/Homer
+		27 of 472 (1e-4) Lhx1(Homeobox)/EmbryoCarcinoma-Lhx1-ChIP-Seq(GSE70957)/Homer
+		28 of 472 (1e-4) Slug(Zf)/Mesoderm-Snai2-ChIP-Seq(GSE61475)/Homer
+		29 of 472 (1e-3) NRF(NRF)/Promoter/Homer
+		30 of 472 (1e-3) Phox2b(Homeobox)/CLBGA-PHOX2B-ChIP-Seq(GSE90683)/Homer
+		31 of 472 (1e-3) Six4(Homeobox)/MCF7-SIX4-ChIP-Seq(Encode)/Homer
+		32 of 472 (1e-3) Tcf12(bHLH)/GM12878-Tcf12-ChIP-Seq(GSE32465)/Homer
+		33 of 472 (1e-3) Lhx2(Homeobox)/HFSC-Lhx2-ChIP-Seq(GSE48068)/Homer
+		34 of 472 (1e-3) Ascl2(bHLH)/ESC-Ascl2-ChIP-Seq(GSE97712)/Homer
+		35 of 472 (1e-2) OCT:OCT(POU,Homeobox)/NPC-OCT6-ChIP-Seq(GSE43916)/Homer
+		36 of 472 (1e-2) ZNF528(Zf)/HEK293-ZNF528.GFP-ChIP-Seq(GSE58341)/Homer
+		37 of 472 (1e-2) OCT:OCT(POU,Homeobox)/NPC-Brn1-ChIP-Seq(GSE35496)/Homer
+		38 of 472 (1e-2) RAR:RXR(NR),DR0/ES-RAR-ChIP-Seq(GSE56893)/Homer
+		39 of 472 (1e-2) Nrf2(bZIP)/Lymphoblast-Nrf2-ChIP-Seq(GSE37589)/Homer
+		40 of 472 (1e-2) Hoxc9(Homeobox)/Ainv15-Hoxc9-ChIP-Seq(GSE21812)/Homer
+		41 of 472 (1e-2) REST-NRSF(Zf)/Jurkat-NRSF-ChIP-Seq/Homer
+		42 of 472 (1e-2) RARg(NR)/ES-RARg-ChIP-Seq(GSE30538)/Homer
+	Skipping...
+	Job finished - if results look good, please send beer to ..
+
+	Cleaning up tmp files...
+

@@ -1,0 +1,82 @@
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 13428826
+total bases: 503669499
+Q20 bases: 470317797(93.3783%)
+Q30 bases: 456562771(90.6473%)
+Q40 bases: 0(0%)
+
+Read2 before filtering:
+total reads: 13428826
+total bases: 510295388
+Q20 bases: 469779117(92.0602%)
+Q30 bases: 454493348(89.0648%)
+Q40 bases: 0(0%)
+
+Read1 after filtering:
+total reads: 13055242
+total bases: 489570480
+Q20 bases: 459444085(93.8464%)
+Q30 bases: 446530357(91.2086%)
+Q40 bases: 0(0%)
+
+Read2 after filtering:
+total reads: 13055242
+total bases: 495953445
+Q20 bases: 462328049(93.22%)
+Q30 bases: 447987466(90.3285%)
+Q40 bases: 0(0%)
+
+Filtering result:
+reads passed filter: 26110484
+reads failed due to low quality: 700788
+reads failed due to too many N: 6704
+reads failed due to too short: 38284
+reads failed due to adapter dimer: 1392
+reads with adapter trimmed: 50544
+bases trimmed due to adapters: 209715
+
+Duplication rate: 5.78319%
+
+Insert size peak (evaluated by paired-end reads): 0
+
+JSON report: /Users/katiemoon/Documents/hc_epigenetics/results/qc/P6SC_H3K4me1_2.fastp.json
+HTML report: /Users/katiemoon/Documents/hc_epigenetics/results/qc/P6SC_H3K4me1_2.fastp.html
+
+fastp -i /Users/katiemoon/Documents/hc_epigenetics/data/fastq/P6SC_H3K4me1_2_R1.fastq.gz -I /Users/katiemoon/Documents/hc_epigenetics/data/fastq/P6SC_H3K4me1_2_R2.fastq.gz -o /Users/katiemoon/Documents/hc_epigenetics/data/trimmed/P6SC_H3K4me1_2_R1.fq.gz -O /Users/katiemoon/Documents/hc_epigenetics/data/trimmed/P6SC_H3K4me1_2_R2.fq.gz -w 6 --detect_adapter_for_pe --trim_poly_g -j /Users/katiemoon/Documents/hc_epigenetics/results/qc/P6SC_H3K4me1_2.fastp.json -h /Users/katiemoon/Documents/hc_epigenetics/results/qc/P6SC_H3K4me1_2.fastp.html 
+fastp v1.3.6, time used: 20 seconds
+[bam_sort_core] merging from 1 files and 6 in-memory blocks...
+WARNING: The minimum distance between intervals in your blacklist is 0. It makes little biological sense to include small regions between two blacklisted regions. Instead, these should likely be blacklisted as well.
+normalization: CPM
+There are 15513539 alignments, of which 0 are completely within a blacklist region.
+bamFilesList: ['/Users/katiemoon/Documents/hc_epigenetics/data/bam/P6SC_H3K4me1_2.filt.bam']
+binLength: 10
+numberOfSamples: None
+blackListFileName: ['/Users/katiemoon/Documents/hc_epigenetics/data/ref/mm10-blacklist.v2.bed']
+skipZeroOverZero: False
+bed_and_bin: False
+genomeChunkSize: None
+defaultFragmentLength: 248
+numberOfProcessors: 6
+verbose: False
+region: None
+bedFile: None
+minMappingQuality: None
+ignoreDuplicates: False
+chrsToSkip: []
+stepSize: 10
+center_read: False
+samFlag_include: None
+samFlag_exclude: None
+minFragmentLength: 0
+maxFragmentLength: 0
+zerosToNans: False
+smoothLength: None
+save_data: False
+out_file_for_raw_data: None
+maxPairedFragmentLength: 992

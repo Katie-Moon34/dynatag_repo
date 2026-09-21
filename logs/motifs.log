@@ -1,0 +1,326 @@
+Number of bins found: 7
+
+	Peak file = /Users/katiemoon/Documents/hc_epigenetics/results/motifs/atoh1/atoh1_elements.bed
+	Genome = mm10
+	Organism = mouse
+	Motif files:
+		/Users/katiemoon/Documents/hc_epigenetics/results/motifs/motifs/sox_tcf.motifs	-m
+	Will report the number of motifs in each peak
+	Peak/BED file conversion summary:
+		BED/Header formatted lines: 7
+		peakfile formatted lines: 0
+		Duplicated Peak IDs: 0
+
+	Peak File Statistics:
+		Total Peaks: 7
+		Redundant Peak IDs: 0
+		Peaks lacking information: 0 (need at least 5 columns per peak)
+		Peaks with misformatted coordinates: 0 (should be integer)
+		Peaks with misformatted strand: 0 (should be either +/- or 0/1)
+
+	Peak file looks good!
+
+	Extracting Sequence...
+	Custom genome sequence directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10/
+
+	Extracting sequences from directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10/
+	Extracting 7 sequences from chr6
+	Reading Positions...
+	Calculating CpG/GC Content of Peaks
+
+	Sequences processed:
+		Auto detected maximum sequence length of 362 bp
+		7 total
+
+	-----------------------
+	offset=0
+	Looking for Motifs...
+
+	Reading input files...
+	7 total sequences read
+	10 motifs loaded
+	Finding instances of 10 motif(s)
+	|0%                                    50%                                  100%|
+	=================================================================================
+	Finding Closest TSS...
+	Annotating:.
+		Annotation	Number of peaks	Total size (bp)	Log2 Ratio (obs/exp)	LogP enrichment (+values depleted)
+		3UTR	0.0	1127101	-0.075	0.053
+		miRNA	0.0	1255	-0.000	0.000
+		ncRNA	0.0	257360	-0.017	0.012
+		TTS	0.0	1520786	-0.100	0.072
+		pseudo	0.0	27929	-0.002	0.001
+		Exon	1.0	1687453	3.663	-2.573
+		Intron	1.0	58604418	-1.455	1.774
+		Intergenic	5.0	84540451	0.338	-1.060
+		Promoter	0.0	1687877	-0.111	0.079
+		5UTR	0.0	132678	-0.009	0.006
+	NOTE: If this part takes more than 2 minutes, there is a good chance
+		your machine ran out of memory: consider hitting ctrl+C and rerunning
+		the command with "-noann"
+	To capture annotation stats in a file, use "-annStats <filename>" next time
+	Annotating:.
+		Annotation	Number of peaks	Total size (bp)	Log2 Ratio (obs/exp)	LogP enrichment (+values depleted)
+		3UTR	0.0	1127101	-0.075	0.053
+		Other	0.0	455886	-0.031	0.021
+		RC?	0.0	505	-0.000	0.000
+		RNA	0.0	7309	-0.000	0.000
+		miRNA	0.0	1255	-0.000	0.000
+		ncRNA	0.0	257360	-0.017	0.012
+		TTS	0.0	1520786	-0.100	0.072
+		LINE	0.0	30202976	-1.470	1.579
+		srpRNA	0.0	2514	-0.000	0.000
+		SINE	1.0	10588494	1.013	-0.912
+		RC	0.0	3131	-0.000	0.000
+		tRNA	0.0	20002	-0.001	0.001
+		DNA?	0.0	8346	-0.001	0.000
+		pseudo	0.0	27929	-0.002	0.001
+		DNA	0.0	1659096	-0.109	0.078
+		Exon	1.0	1687453	3.663	-2.573
+		Intron	1.0	38000355	-0.830	0.832
+		Intergenic	4.0	41304303	1.049	-2.331
+		Promoter	0.0	1687877	-0.111	0.079
+		5UTR	0.0	132678	-0.009	0.006
+		LTR?	0.0	14932	-0.001	0.001
+		scRNA	0.0	33507	-0.002	0.002
+		CpG-Island	0.0	130443	-0.009	0.006
+		Low_complexity	0.0	1058162	-0.070	0.050
+		LTR	0.0	16135920	-0.885	0.799
+		Simple_repeat	0.0	3170217	-0.204	0.150
+		snRNA	0.0	12732	-0.001	0.001
+		Unknown	0.0	29661	-0.002	0.001
+		SINE?	0.0	1416	-0.000	0.000
+		Satellite	0.0	300877	-0.020	0.014
+		rRNA	0.0	8958	-0.001	0.000
+	Counting Tags in Peaks from each directory...
+	Organism: mouse
+	Loading Gene Informaiton...
+	Outputing Annotation File...
+	Done annotating peaks file
+
+
+	Peak file = /Users/katiemoon/Documents/hc_epigenetics/results/motifs/atoh1/atoh1_elements.bed
+	Genome = mm10
+	Organism = mouse
+	Motif files:
+		/Users/katiemoon/Documents/hc_epigenetics/results/motifs/motifs/sox_tcf.motifs	-m
+	Will produce a motif bed file: /Users/katiemoon/Documents/hc_epigenetics/results/motifs/atoh1/atoh1_motif_positions.bed
+	Peak/BED file conversion summary:
+		BED/Header formatted lines: 7
+		peakfile formatted lines: 0
+		Duplicated Peak IDs: 0
+
+	Peak File Statistics:
+		Total Peaks: 7
+		Redundant Peak IDs: 0
+		Peaks lacking information: 0 (need at least 5 columns per peak)
+		Peaks with misformatted coordinates: 0 (should be integer)
+		Peaks with misformatted strand: 0 (should be either +/- or 0/1)
+
+	Peak file looks good!
+
+	Extracting Sequence...
+	Custom genome sequence directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10/
+
+	Extracting sequences from directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10/
+	Extracting 7 sequences from chr6
+	Reading Positions...
+	Calculating CpG/GC Content of Peaks
+
+	Sequences processed:
+		Auto detected maximum sequence length of 362 bp
+		7 total
+
+	-----------------------
+	offset=0
+	Looking for Motifs...
+
+	Reading input files...
+	7 total sequences read
+	10 motifs loaded
+	Finding instances of 10 motif(s)
+	|0%                                    50%                                  100%|
+	=================================================================================
+	Finding Closest TSS...
+	Annotating:.
+		Annotation	Number of peaks	Total size (bp)	Log2 Ratio (obs/exp)	LogP enrichment (+values depleted)
+		3UTR	0.0	1127101	-0.075	0.053
+		miRNA	0.0	1255	-0.000	0.000
+		ncRNA	0.0	257360	-0.017	0.012
+		TTS	0.0	1520786	-0.100	0.072
+		pseudo	0.0	27929	-0.002	0.001
+		Exon	1.0	1687453	3.663	-2.573
+		Intron	1.0	58604418	-1.455	1.774
+		Intergenic	5.0	84540451	0.338	-1.060
+		Promoter	0.0	1687877	-0.111	0.079
+		5UTR	0.0	132678	-0.009	0.006
+	NOTE: If this part takes more than 2 minutes, there is a good chance
+		your machine ran out of memory: consider hitting ctrl+C and rerunning
+		the command with "-noann"
+	To capture annotation stats in a file, use "-annStats <filename>" next time
+	Annotating:.
+		Annotation	Number of peaks	Total size (bp)	Log2 Ratio (obs/exp)	LogP enrichment (+values depleted)
+		3UTR	0.0	1127101	-0.075	0.053
+		Other	0.0	455886	-0.031	0.021
+		RC?	0.0	505	-0.000	0.000
+		RNA	0.0	7309	-0.000	0.000
+		miRNA	0.0	1255	-0.000	0.000
+		ncRNA	0.0	257360	-0.017	0.012
+		TTS	0.0	1520786	-0.100	0.072
+		LINE	0.0	30202976	-1.470	1.579
+		srpRNA	0.0	2514	-0.000	0.000
+		SINE	1.0	10588494	1.013	-0.912
+		RC	0.0	3131	-0.000	0.000
+		tRNA	0.0	20002	-0.001	0.001
+		DNA?	0.0	8346	-0.001	0.000
+		pseudo	0.0	27929	-0.002	0.001
+		DNA	0.0	1659096	-0.109	0.078
+		Exon	1.0	1687453	3.663	-2.573
+		Intron	1.0	38000355	-0.830	0.832
+		Intergenic	4.0	41304303	1.049	-2.331
+		Promoter	0.0	1687877	-0.111	0.079
+		5UTR	0.0	132678	-0.009	0.006
+		LTR?	0.0	14932	-0.001	0.001
+		scRNA	0.0	33507	-0.002	0.002
+		CpG-Island	0.0	130443	-0.009	0.006
+		Low_complexity	0.0	1058162	-0.070	0.050
+		LTR	0.0	16135920	-0.885	0.799
+		Simple_repeat	0.0	3170217	-0.204	0.150
+		snRNA	0.0	12732	-0.001	0.001
+		Unknown	0.0	29661	-0.002	0.001
+		SINE?	0.0	1416	-0.000	0.000
+		Satellite	0.0	300877	-0.020	0.014
+		rRNA	0.0	8958	-0.001	0.000
+	Counting Tags in Peaks from each directory...
+	Organism: mouse
+	Loading Gene Informaiton...
+	Outputing Annotation File...
+	Done annotating peaks file
+
+	Custom genome sequence directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/data/genomes/mm10
+
+	Extracting sequences from directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/data/genomes/mm10
+	Extracting 7 sequences from chr6
+Number of bins found: 6197
+
+	Peak file = /Users/katiemoon/Documents/hc_epigenetics/results/motifs/hc_enhancers/hc_enhancers.bed
+	Genome = mm10
+	Organism = mouse
+	Motif files:
+		/Users/katiemoon/Documents/hc_epigenetics/results/motifs/motifs/sox_tcf.motifs	-m
+	Will report the number of motifs in each peak
+	Peak/BED file conversion summary:
+		BED/Header formatted lines: 6197
+		peakfile formatted lines: 0
+		Duplicated Peak IDs: 0
+
+	Peak File Statistics:
+		Total Peaks: 6197
+		Redundant Peak IDs: 0
+		Peaks lacking information: 0 (need at least 5 columns per peak)
+		Peaks with misformatted coordinates: 0 (should be integer)
+		Peaks with misformatted strand: 0 (should be either +/- or 0/1)
+
+	Peak file looks good!
+
+	Extracting Sequence...
+	Custom genome sequence directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10/
+
+	Extracting sequences from directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10/
+	Extracting 385 sequences from chr1
+	Extracting 492 sequences from chr2
+	Extracting 209 sequences from chr3
+	Extracting 482 sequences from chr4
+	Extracting 450 sequences from chr5
+	Extracting 265 sequences from chr6
+	Extracting 423 sequences from chr7
+	Extracting 325 sequences from chr8
+	Extracting 403 sequences from chr9
+	Extracting 273 sequences from chr10
+	Extracting 541 sequences from chr11
+	Extracting 262 sequences from chr12
+	Extracting 264 sequences from chr13
+	Extracting 233 sequences from chr14
+	Extracting 280 sequences from chr15
+	Extracting 158 sequences from chr16
+	Extracting 284 sequences from chr17
+	Extracting 210 sequences from chr18
+	Extracting 236 sequences from chr19
+	Extracting 22 sequences from chrX
+	Reading Positions...
+	Calculating CpG/GC Content of Peaks
+
+	Sequences processed:
+		Auto detected maximum sequence length of 273 bp
+		6197 total
+
+	-----------------------
+	offset=0
+	Looking for Motifs...
+
+	Reading input files...
+	6197 total sequences read
+	10 motifs loaded
+	Finding instances of 10 motif(s)
+	|0%                                    50%                                  100%|
+	=================================================================================
+	Finding Closest TSS...
+	Annotating:....................
+		Annotation	Number of peaks	Total size (bp)	Log2 Ratio (obs/exp)	LogP enrichment (+values depleted)
+		3UTR	92.0	20931892	0.900	-17.273
+		miRNA	1.0	34262	3.631	-2.557
+		ncRNA	18.0	4421991	0.789	-3.895
+		TTS	138.0	28468393	1.041	-31.786
+		pseudo	0.0	578215	-1.240	1.362
+		Exon	285.0	35013924	1.789	-157.636
+		Intron	2874.0	962088562	0.343	-128.066
+		Intergenic	2786.0	1545159908	-0.386	241.800
+		Promoter	0.0	31483328	-6.249	74.615
+		5UTR	3.0	2374057	-0.899	1.654
+		snoRNA	0.0	19	-0.000	0.000
+		rRNA	0.0	5631	-0.019	0.013
+	NOTE: If this part takes more than 2 minutes, there is a good chance
+		your machine ran out of memory: consider hitting ctrl+C and rerunning
+		the command with "-noann"
+	To capture annotation stats in a file, use "-annStats <filename>" next time
+	Annotating:....................
+		Annotation	Number of peaks	Total size (bp)	Log2 Ratio (obs/exp)	LogP enrichment (+values depleted)
+		3UTR	92.0	20931892	0.900	-17.293
+		Other	7.0	7145139	-1.265	5.115
+		RC?	0.0	10979	-0.037	0.026
+		RNA	0.0	113962	-0.343	0.268
+		miRNA	1.0	34262	3.632	-2.557
+		ncRNA	18.0	4421991	0.790	-3.899
+		TTS	138.0	28468393	1.042	-31.819
+		LINE	152.0	520779584	-3.012	868.762
+		LINE?	0.0	8168	-0.027	0.019
+		srpRNA	0.0	42953	-0.139	0.101
+		SINE	161.0	193418762	-1.500	137.488
+		RC	0.0	65629	-0.207	0.155
+		tRNA	4.0	265758	2.676	-5.549
+		DNA?	0.0	142070	-0.416	0.335
+		pseudo	0.0	578215	-1.240	1.362
+		DNA	49.0	28318869	-0.445	4.265
+		Exon	285.0	35013924	1.789	-157.730
+		Intron	2474.0	609603944	0.785	-434.703
+		Intergenic	2267.0	773369385	0.316	-77.441
+		Promoter	0.0	31483328	-6.249	74.581
+		5UTR	3.0	2374057	-0.898	1.653
+		snoRNA	0.0	19	-0.000	0.000
+		LTR?	2.0	192386	2.142	-2.573
+		scRNA	1.0	576021	-0.440	0.499
+		CpG-Island	258.0	2981731	5.200	-687.670
+		Low_complexity	44.0	18457473	0.018	-0.718
+		LTR	193.0	292469782	-1.835	275.067
+		Simple_repeat	36.0	55203169	-1.852	50.886
+		snRNA	4.0	236385	2.845	-5.963
+		Unknown	6.0	1202308	1.084	-2.691
+		SINE?	0.0	29758	-0.098	0.070
+		Satellite	2.0	3651494	-2.104	4.761
+		rRNA	0.0	165619	-0.475	0.390
+	Counting Tags in Peaks from each directory...
+	Organism: mouse
+	Loading Gene Informaiton...
+	Outputing Annotation File...
+	Done annotating peaks file
+

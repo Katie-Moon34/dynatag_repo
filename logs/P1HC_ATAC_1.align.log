@@ -1,0 +1,92 @@
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 13817294
+total bases: 518511140
+Q20 bases: 508222606(98.0158%)
+Q30 bases: 504781213(97.352%)
+Q40 bases: 0(0%)
+
+Read2 before filtering:
+total reads: 13817294
+total bases: 518484056
+Q20 bases: 500523684(96.536%)
+Q30 bases: 495525972(95.5721%)
+Q40 bases: 0(0%)
+
+Read1 after filtering:
+total reads: 13563068
+total bases: 508264966
+Q20 bases: 499006893(98.1785%)
+Q30 bases: 495771746(97.542%)
+Q40 bases: 0(0%)
+
+Read2 after filtering:
+total reads: 13563068
+total bases: 508231188
+Q20 bases: 495448681(97.4849%)
+Q30 bases: 490955837(96.6009%)
+Q40 bases: 0(0%)
+
+Filtering result:
+reads passed filter: 27126136
+reads failed due to low quality: 446520
+reads failed due to too many N: 13682
+reads failed due to too short: 47884
+reads failed due to adapter dimer: 366
+reads with adapter trimmed: 500202
+bases trimmed due to adapters: 1274824
+
+Duplication rate: 14.0742%
+
+Insert size peak (evaluated by paired-end reads): 41
+
+JSON report: /Users/katiemoon/Documents/hc_epigenetics/results/qc/P1HC_ATAC_1.fastp.json
+HTML report: /Users/katiemoon/Documents/hc_epigenetics/results/qc/P1HC_ATAC_1.fastp.html
+
+fastp -i /Users/katiemoon/Documents/hc_epigenetics/data/fastq/P1HC_ATAC_1_R1.fastq.gz -I /Users/katiemoon/Documents/hc_epigenetics/data/fastq/P1HC_ATAC_1_R2.fastq.gz -o /Users/katiemoon/Documents/hc_epigenetics/data/trimmed/P1HC_ATAC_1_R1.fq.gz -O /Users/katiemoon/Documents/hc_epigenetics/data/trimmed/P1HC_ATAC_1_R2.fq.gz -w 6 --detect_adapter_for_pe --trim_poly_g -j /Users/katiemoon/Documents/hc_epigenetics/results/qc/P1HC_ATAC_1.fastp.json -h /Users/katiemoon/Documents/hc_epigenetics/results/qc/P1HC_ATAC_1.fastp.html 
+fastp v1.3.6, time used: 18 seconds
+[bam_sort_core] merging from 1 files and 6 in-memory blocks...
+[E::hts_open_format] Failed to open file "/var/folders/3_/gxwzmc314ds_14s23vlwm7180000gn/T/_deeptools_jj7h03y9.bam" : Too many open files
+Traceback (most recent call last):
+  File "/Users/katiemoon/miniconda3/envs/hc_epi/bin/alignmentSieve", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/katiemoon/miniconda3/envs/hc_epi/lib/python3.11/site-packages/deeptools/alignmentSieve.py", line 409, in main
+    pysam.samtools.cat(*arguments)
+  File "/Users/katiemoon/miniconda3/envs/hc_epi/lib/python3.11/site-packages/pysam/utils.py", line 84, in __call__
+    raise SamtoolsError(
+pysam.utils.SamtoolsError: "samtools returned with error 1: stdout=, stderr=samtools cat: fail to open file '/var/folders/3_/gxwzmc314ds_14s23vlwm7180000gn/T/_deeptools_jj7h03y9.bam': Too many open files\n"
+WARNING: The minimum distance between intervals in your blacklist is 0. It makes little biological sense to include small regions between two blacklisted regions. Instead, these should likely be blacklisted as well.
+normalization: CPM
+There are 18051453 alignments, of which 0 are completely within a blacklist region.
+bamFilesList: ['/Users/katiemoon/Documents/hc_epigenetics/data/bam/P1HC_ATAC_1.filt.bam']
+binLength: 10
+numberOfSamples: None
+blackListFileName: ['/Users/katiemoon/Documents/hc_epigenetics/data/ref/mm10-blacklist.v2.bed']
+skipZeroOverZero: False
+bed_and_bin: False
+genomeChunkSize: None
+defaultFragmentLength: 178
+numberOfProcessors: 6
+verbose: False
+region: None
+bedFile: None
+minMappingQuality: None
+ignoreDuplicates: False
+chrsToSkip: []
+stepSize: 10
+center_read: False
+samFlag_include: None
+samFlag_exclude: None
+minFragmentLength: 0
+maxFragmentLength: 0
+zerosToNans: False
+smoothLength: None
+save_data: False
+out_file_for_raw_data: None
+maxPairedFragmentLength: 712
