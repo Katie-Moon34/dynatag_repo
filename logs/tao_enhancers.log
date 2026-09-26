@@ -6,12 +6,12 @@
 		/Users/katiemoon/Documents/hc_epigenetics/results/motifs/motifs/sox_tcf.motifs	-m
 	Will report the number of motifs in each peak
 	Peak/BED file conversion summary:
-		BED/Header formatted lines: 2038
+		BED/Header formatted lines: 1869
 		peakfile formatted lines: 0
 		Duplicated Peak IDs: 0
 
 	Peak File Statistics:
-		Total Peaks: 2038
+		Total Peaks: 1869
 		Redundant Peak IDs: 0
 		Peaks lacking information: 0 (need at least 5 columns per peak)
 		Peaks with misformatted coordinates: 0 (should be integer)
@@ -23,39 +23,39 @@
 	Custom genome sequence directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10/
 
 	Extracting sequences from directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10/
-	Extracting 145 sequences from chr1
-	Extracting 233 sequences from chr2
-	Extracting 133 sequences from chr3
-	Extracting 151 sequences from chr4
-	Extracting 125 sequences from chr5
-	Extracting 159 sequences from chr6
-	Extracting 102 sequences from chr7
-	Extracting 146 sequences from chr8
-	Extracting 90 sequences from chr9
-	Extracting 132 sequences from chr10
-	Extracting 57 sequences from chr11
-	Extracting 85 sequences from chr12
-	Extracting 49 sequences from chr13
-	Extracting 73 sequences from chr14
-	Extracting 60 sequences from chr15
-	Extracting 69 sequences from chr16
-	Extracting 96 sequences from chr17
-	Extracting 88 sequences from chr18
-	Extracting 21 sequences from chr19
-	Extracting 24 sequences from chrX
+	Extracting 132 sequences from chr1
+	Extracting 174 sequences from chr2
+	Extracting 91 sequences from chr3
+	Extracting 175 sequences from chr4
+	Extracting 120 sequences from chr5
+	Extracting 131 sequences from chr6
+	Extracting 131 sequences from chr7
+	Extracting 122 sequences from chr8
+	Extracting 100 sequences from chr9
+	Extracting 80 sequences from chr10
+	Extracting 79 sequences from chr11
+	Extracting 94 sequences from chr12
+	Extracting 58 sequences from chr13
+	Extracting 71 sequences from chr14
+	Extracting 40 sequences from chr15
+	Extracting 74 sequences from chr16
+	Extracting 81 sequences from chr17
+	Extracting 65 sequences from chr18
+	Extracting 33 sequences from chr19
+	Extracting 18 sequences from chrX
 	Reading Positions...
 	Calculating CpG/GC Content of Peaks
 
 	Sequences processed:
-		Auto detected maximum sequence length of 570 bp
-		2038 total
+		Auto detected maximum sequence length of 481 bp
+		1869 total
 
 	-----------------------
 	offset=0
 	Looking for Motifs...
 
 	Reading input files...
-	2038 total sequences read
+	1869 total sequences read
 	10 motifs loaded
 	Finding instances of 10 motif(s)
 	|0%                                    50%                                  100%|
@@ -63,16 +63,16 @@
 	Finding Closest TSS...
 	Annotating:....................
 		Annotation	Number of peaks	Total size (bp)	Log2 Ratio (obs/exp)	LogP enrichment (+values depleted)
-		3UTR	18.0	20931892	0.151	-1.020
-		miRNA	0.0	34262	-0.038	0.027
-		ncRNA	4.0	4421991	0.224	-0.804
-		TTS	34.0	28468393	0.624	-4.558
-		pseudo	0.0	578215	-0.534	0.448
-		Exon	80.0	35013924	1.560	-37.048
-		Intron	917.0	962088562	0.299	-33.156
-		Intergenic	584.0	1545159908	-1.035	380.643
-		Promoter	340.0	31483328	3.801	-610.013
-		5UTR	61.0	2374057	5.052	-158.230
+		3UTR	13.0	20931892	-0.194	0.981
+		miRNA	0.0	34262	-0.035	0.024
+		ncRNA	12.0	4421991	1.933	-9.141
+		TTS	31.0	28468393	0.616	-4.201
+		pseudo	0.0	578215	-0.497	0.411
+		Exon	83.0	35013924	1.738	-45.579
+		Intron	765.0	962088562	0.162	-9.777
+		Intergenic	500.0	1545159908	-1.135	396.038
+		Promoter	410.0	31483328	4.196	-852.484
+		5UTR	55.0	2374057	5.027	-141.984
 		snoRNA	0.0	19	-0.000	0.000
 		rRNA	0.0	5631	-0.006	0.004
 	NOTE: If this part takes more than 2 minutes, there is a good chance
@@ -81,39 +81,39 @@
 	To capture annotation stats in a file, use "-annStats <filename>" next time
 	Annotating:....................
 		Annotation	Number of peaks	Total size (bp)	Log2 Ratio (obs/exp)	LogP enrichment (+values depleted)
-		3UTR	18.0	20931892	0.151	-1.022
-		Other	0.0	7145139	-2.711	5.541
-		RC?	0.0	10979	-0.012	0.009
-		RNA	0.0	113962	-0.122	0.088
-		miRNA	0.0	34262	-0.038	0.027
-		ncRNA	4.0	4421991	0.224	-0.805
-		TTS	34.0	28468393	0.625	-4.564
-		LINE	49.0	520779584	-3.041	289.636
-		LINE?	0.0	8168	-0.009	0.006
-		srpRNA	0.0	42953	-0.047	0.033
-		SINE	39.0	193418762	-1.941	63.954
-		RC	0.0	65629	-0.072	0.051
-		tRNA	0.0	265758	-0.270	0.206
-		DNA?	0.0	142070	-0.151	0.110
-		pseudo	0.0	578215	-0.534	0.448
-		DNA	15.0	28318869	-0.548	2.553
-		Exon	80.0	35013924	1.561	-37.072
-		Intron	749.0	609603944	0.666	-98.163
-		Intergenic	478.0	773369385	-0.325	20.616
-		Promoter	340.0	31483328	3.802	-610.158
-		5UTR	61.0	2374057	5.052	-158.257
+		3UTR	13.0	20931892	-0.193	0.980
+		Other	0.0	7145139	-2.606	5.081
+		RC?	0.0	10979	-0.011	0.008
+		RNA	0.0	113962	-0.112	0.081
+		miRNA	0.0	34262	-0.035	0.024
+		ncRNA	12.0	4421991	1.934	-9.145
+		TTS	31.0	28468393	0.617	-4.206
+		LINE	34.0	520779584	-3.443	292.379
+		LINE?	0.0	8168	-0.008	0.006
+		srpRNA	0.0	42953	-0.043	0.031
+		SINE	34.0	193418762	-2.014	61.325
+		RC	0.0	65629	-0.066	0.047
+		tRNA	0.0	265758	-0.249	0.189
+		DNA?	0.0	142070	-0.139	0.101
+		pseudo	0.0	578215	-0.496	0.411
+		DNA	6.0	28318869	-1.745	8.409
+		Exon	83.0	35013924	1.739	-45.606
+		Intron	630.0	609603944	0.541	-56.506
+		Intergenic	426.0	773369385	-0.367	23.173
+		Promoter	410.0	31483328	4.197	-852.662
+		5UTR	55.0	2374057	5.028	-142.008
 		snoRNA	0.0	19	-0.000	0.000
-		LTR?	0.0	192386	-0.200	0.149
-		scRNA	1.0	576021	1.165	-1.022
-		CpG-Island	87.0	2981731	5.236	-235.932
-		Low_complexity	1.0	18457473	-3.837	11.610
-		LTR	78.0	292469782	-1.538	73.964
-		Simple_repeat	4.0	55203169	-3.418	31.184
-		snRNA	0.0	236385	-0.243	0.183
-		Unknown	0.0	1202308	-0.950	0.931
-		SINE?	0.0	29758	-0.033	0.023
-		Satellite	0.0	3651494	-1.938	2.830
-		rRNA	0.0	165619	-0.174	0.128
+		LTR?	0.0	192386	-0.185	0.137
+		scRNA	0.0	576021	-0.495	0.409
+		CpG-Island	86.0	2981731	5.344	-239.683
+		Low_complexity	0.0	18457473	-3.828	13.154
+		LTR	48.0	292469782	-2.113	99.438
+		Simple_repeat	1.0	55203169	-5.293	35.906
+		snRNA	0.0	236385	-0.224	0.168
+		Unknown	0.0	1202308	-0.891	0.854
+		SINE?	0.0	29758	-0.030	0.021
+		Satellite	0.0	3651494	-1.847	2.595
+		rRNA	0.0	165619	-0.160	0.118
 	Counting Tags in Peaks from each directory...
 	Organism: mouse
 	Loading Gene Informaiton...
@@ -128,12 +128,12 @@
 		/Users/katiemoon/Documents/hc_epigenetics/results/motifs/motifs/sox_tcf.motifs	-m
 	Will produce a motif bed file: /Users/katiemoon/Documents/hc_epigenetics/results/tao_enhancers/HCenh_openP1SC_motif_positions.bed
 	Peak/BED file conversion summary:
-		BED/Header formatted lines: 2038
+		BED/Header formatted lines: 1869
 		peakfile formatted lines: 0
 		Duplicated Peak IDs: 0
 
 	Peak File Statistics:
-		Total Peaks: 2038
+		Total Peaks: 1869
 		Redundant Peak IDs: 0
 		Peaks lacking information: 0 (need at least 5 columns per peak)
 		Peaks with misformatted coordinates: 0 (should be integer)
@@ -145,39 +145,39 @@
 	Custom genome sequence directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10/
 
 	Extracting sequences from directory: /Users/katiemoon/miniconda3/envs/hc_epi/share/homer/.//data/genomes/mm10/
-	Extracting 145 sequences from chr1
-	Extracting 233 sequences from chr2
-	Extracting 133 sequences from chr3
-	Extracting 151 sequences from chr4
-	Extracting 125 sequences from chr5
-	Extracting 159 sequences from chr6
-	Extracting 102 sequences from chr7
-	Extracting 146 sequences from chr8
-	Extracting 90 sequences from chr9
-	Extracting 132 sequences from chr10
-	Extracting 57 sequences from chr11
-	Extracting 85 sequences from chr12
-	Extracting 49 sequences from chr13
-	Extracting 73 sequences from chr14
-	Extracting 60 sequences from chr15
-	Extracting 69 sequences from chr16
-	Extracting 96 sequences from chr17
-	Extracting 88 sequences from chr18
-	Extracting 21 sequences from chr19
-	Extracting 24 sequences from chrX
+	Extracting 132 sequences from chr1
+	Extracting 174 sequences from chr2
+	Extracting 91 sequences from chr3
+	Extracting 175 sequences from chr4
+	Extracting 120 sequences from chr5
+	Extracting 131 sequences from chr6
+	Extracting 131 sequences from chr7
+	Extracting 122 sequences from chr8
+	Extracting 100 sequences from chr9
+	Extracting 80 sequences from chr10
+	Extracting 79 sequences from chr11
+	Extracting 94 sequences from chr12
+	Extracting 58 sequences from chr13
+	Extracting 71 sequences from chr14
+	Extracting 40 sequences from chr15
+	Extracting 74 sequences from chr16
+	Extracting 81 sequences from chr17
+	Extracting 65 sequences from chr18
+	Extracting 33 sequences from chr19
+	Extracting 18 sequences from chrX
 	Reading Positions...
 	Calculating CpG/GC Content of Peaks
 
 	Sequences processed:
-		Auto detected maximum sequence length of 570 bp
-		2038 total
+		Auto detected maximum sequence length of 481 bp
+		1869 total
 
 	-----------------------
 	offset=0
 	Looking for Motifs...
 
 	Reading input files...
-	2038 total sequences read
+	1869 total sequences read
 	10 motifs loaded
 	Finding instances of 10 motif(s)
 	|0%                                    50%                                  100%|
@@ -185,16 +185,16 @@
 	Finding Closest TSS...
 	Annotating:....................
 		Annotation	Number of peaks	Total size (bp)	Log2 Ratio (obs/exp)	LogP enrichment (+values depleted)
-		3UTR	18.0	20931892	0.151	-1.020
-		miRNA	0.0	34262	-0.038	0.027
-		ncRNA	4.0	4421991	0.224	-0.804
-		TTS	34.0	28468393	0.624	-4.558
-		pseudo	0.0	578215	-0.534	0.448
-		Exon	80.0	35013924	1.560	-37.048
-		Intron	917.0	962088562	0.299	-33.156
-		Intergenic	584.0	1545159908	-1.035	380.643
-		Promoter	340.0	31483328	3.801	-610.013
-		5UTR	61.0	2374057	5.052	-158.230
+		3UTR	13.0	20931892	-0.194	0.981
+		miRNA	0.0	34262	-0.035	0.024
+		ncRNA	12.0	4421991	1.933	-9.141
+		TTS	31.0	28468393	0.616	-4.201
+		pseudo	0.0	578215	-0.497	0.411
+		Exon	83.0	35013924	1.738	-45.579
+		Intron	765.0	962088562	0.162	-9.777
+		Intergenic	500.0	1545159908	-1.135	396.038
+		Promoter	410.0	31483328	4.196	-852.484
+		5UTR	55.0	2374057	5.027	-141.984
 		snoRNA	0.0	19	-0.000	0.000
 		rRNA	0.0	5631	-0.006	0.004
 	NOTE: If this part takes more than 2 minutes, there is a good chance
@@ -203,39 +203,39 @@
 	To capture annotation stats in a file, use "-annStats <filename>" next time
 	Annotating:....................
 		Annotation	Number of peaks	Total size (bp)	Log2 Ratio (obs/exp)	LogP enrichment (+values depleted)
-		3UTR	18.0	20931892	0.151	-1.022
-		Other	0.0	7145139	-2.711	5.541
-		RC?	0.0	10979	-0.012	0.009
-		RNA	0.0	113962	-0.122	0.088
-		miRNA	0.0	34262	-0.038	0.027
-		ncRNA	4.0	4421991	0.224	-0.805
-		TTS	34.0	28468393	0.625	-4.564
-		LINE	49.0	520779584	-3.041	289.636
-		LINE?	0.0	8168	-0.009	0.006
-		srpRNA	0.0	42953	-0.047	0.033
-		SINE	39.0	193418762	-1.941	63.954
-		RC	0.0	65629	-0.072	0.051
-		tRNA	0.0	265758	-0.270	0.206
-		DNA?	0.0	142070	-0.151	0.110
-		pseudo	0.0	578215	-0.534	0.448
-		DNA	15.0	28318869	-0.548	2.553
-		Exon	80.0	35013924	1.561	-37.072
-		Intron	749.0	609603944	0.666	-98.163
-		Intergenic	478.0	773369385	-0.325	20.616
-		Promoter	340.0	31483328	3.802	-610.158
-		5UTR	61.0	2374057	5.052	-158.257
+		3UTR	13.0	20931892	-0.193	0.980
+		Other	0.0	7145139	-2.606	5.081
+		RC?	0.0	10979	-0.011	0.008
+		RNA	0.0	113962	-0.112	0.081
+		miRNA	0.0	34262	-0.035	0.024
+		ncRNA	12.0	4421991	1.934	-9.145
+		TTS	31.0	28468393	0.617	-4.206
+		LINE	34.0	520779584	-3.443	292.379
+		LINE?	0.0	8168	-0.008	0.006
+		srpRNA	0.0	42953	-0.043	0.031
+		SINE	34.0	193418762	-2.014	61.325
+		RC	0.0	65629	-0.066	0.047
+		tRNA	0.0	265758	-0.249	0.189
+		DNA?	0.0	142070	-0.139	0.101
+		pseudo	0.0	578215	-0.496	0.411
+		DNA	6.0	28318869	-1.745	8.409
+		Exon	83.0	35013924	1.739	-45.606
+		Intron	630.0	609603944	0.541	-56.506
+		Intergenic	426.0	773369385	-0.367	23.173
+		Promoter	410.0	31483328	4.197	-852.662
+		5UTR	55.0	2374057	5.028	-142.008
 		snoRNA	0.0	19	-0.000	0.000
-		LTR?	0.0	192386	-0.200	0.149
-		scRNA	1.0	576021	1.165	-1.022
-		CpG-Island	87.0	2981731	5.236	-235.932
-		Low_complexity	1.0	18457473	-3.837	11.610
-		LTR	78.0	292469782	-1.538	73.964
-		Simple_repeat	4.0	55203169	-3.418	31.184
-		snRNA	0.0	236385	-0.243	0.183
-		Unknown	0.0	1202308	-0.950	0.931
-		SINE?	0.0	29758	-0.033	0.023
-		Satellite	0.0	3651494	-1.938	2.830
-		rRNA	0.0	165619	-0.174	0.128
+		LTR?	0.0	192386	-0.185	0.137
+		scRNA	0.0	576021	-0.495	0.409
+		CpG-Island	86.0	2981731	5.344	-239.683
+		Low_complexity	0.0	18457473	-3.828	13.154
+		LTR	48.0	292469782	-2.113	99.438
+		Simple_repeat	1.0	55203169	-5.293	35.906
+		snRNA	0.0	236385	-0.224	0.168
+		Unknown	0.0	1202308	-0.891	0.854
+		SINE?	0.0	29758	-0.030	0.021
+		Satellite	0.0	3651494	-1.847	2.595
+		rRNA	0.0	165619	-0.160	0.118
 	Counting Tags in Peaks from each directory...
 	Organism: mouse
 	Loading Gene Informaiton...

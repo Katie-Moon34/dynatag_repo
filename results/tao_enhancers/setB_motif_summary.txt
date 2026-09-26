@@ -1,0 +1,26 @@
+Tao 2021 기준 HC 인핸서 (active + primed) 별 Sox2 / Tcf7l2 결합 모티프
+n = 4963
+
+  전체                           n= 4963 | Sox2≥1  30.4% | Tcf7l2≥1   2.3% | Tcf/Lef≥1  20.5% | 둘다(Sox2&Tcf/Lef)   9.4% | Atoh1 E-box≥1  36.1%
+    active (K4me1+K27ac)       n=  315 | Sox2≥1  27.6% | Tcf7l2≥1   2.2% | Tcf/Lef≥1  21.6% | 둘다(Sox2&Tcf/Lef)   8.9% | Atoh1 E-box≥1  38.1%
+    primed (K4me1 only)        n= 4648 | Sox2≥1  30.6% | Tcf7l2≥1   2.3% | Tcf/Lef≥1  20.4% | 둘다(Sox2&Tcf/Lef)   9.4% | Atoh1 E-box≥1  36.0%
+
+P1 SC 에서의 상태별:
+    P1 SC 닫힘                   n= 3094 | Sox2≥1  25.2% | Tcf7l2≥1   2.1% | Tcf/Lef≥1  16.7% | 둘다(Sox2&Tcf/Lef)   6.6% | Atoh1 E-box≥1  34.3%
+    P1 SC 열림 → P21 닫힘          n= 1537 | Sox2≥1  41.8% | Tcf7l2≥1   3.0% | Tcf/Lef≥1  28.6% | 둘다(Sox2&Tcf/Lef)  15.4% | Atoh1 E-box≥1  39.8%
+    P1 SC 열림 → P21 유지          n=  332 | Sox2≥1  25.6% | Tcf7l2≥1   1.8% | Tcf/Lef≥1  18.1% | 둘다(Sox2&Tcf/Lef)   7.5% | Atoh1 E-box≥1  35.5%
+
+ATOH1 결합별 (E17 HC CUT&RUN):
+    ATOH1 결합                   n=  713 | Sox2≥1  34.6% | Tcf7l2≥1   3.2% | Tcf/Lef≥1  21.2% | 둘다(Sox2&Tcf/Lef)  10.1% | Atoh1 E-box≥1  65.9%
+    ATOH1 비결합                  n= 4250 | Sox2≥1  29.7% | Tcf7l2≥1   2.2% | Tcf/Lef≥1  20.4% | 둘다(Sox2&Tcf/Lef)   9.3% | Atoh1 E-box≥1  31.1%
+
+모티프 수 평균 (인핸서당):
+  Sox2        0.39
+  Tcf7l2      0.02
+  Lef1        0.21
+  Tcf7        0.10
+  Tcf3        0.07
+  Atoh1_Ebox  0.80
+
+* Tcf7l2 열 = HOMER TCFL2(HMG) 행렬 (ACWTCAAAGG), 엄격해서 빈도가 낮음. Tcf/Lef≥1 이 Wnt 계열 전체.
+* Tcf4_bHLH 는 E2-2 (E-box) 이며 Wnt 가 아님. 참고용.

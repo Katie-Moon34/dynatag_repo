@@ -53,12 +53,25 @@ python3 - "$DIFF" "$REF_DIR/mm10_TSS.bed" "$CONS" "$OUT" "$MIN_KB" "$MAX_KB" <<'
 import sys, os, bisect
 diff, tssf, cons, out, min_kb, max_kb = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], float(sys.argv[5])*1000, float(sys.argv[6])*1000
 
-genes = {l.strip() for l in open(os.path.join(diff, "HC_genes_symbols.txt")) if l.strip()}
+# Tao 기준으로 만든 TSS 파일이 있으면 그것을 쓴다 (12_hc_genes_tao.sh 결과).
+# 없으면 예전 방식(심볼 목록 + UCSC refGene TSS)으로 되돌아간다.
+tao_tss = os.path.join(diff, "HC_gene_TSS_tao.bed")
 tss = {}                                   # chrom -> sorted [(pos, gene)]
-for l in open(tssf):
-    f = l.rstrip("\n").split("\t")
-    if len(f) < 4 or f[3] not in genes: continue
-    tss.setdefault(f[0], []).append((int(f[1]), f[3]))
+if os.path.exists(tao_tss):
+    GENE_SOURCE = "Tao 기준 (12_hc_genes_tao.sh: DESeq2 baseMean>50, FPKM>1, log2FC>1, padj<0.01)"
+    genes = set()
+    for l in open(tao_tss):
+        f = l.rstrip("\n").split("\t")
+        if len(f) < 4: continue
+        tss.setdefault(f[0], []).append((int(f[1]), f[3])); genes.add(f[3])
+else:
+    GENE_SOURCE = "기존 HC_genes_symbols.txt (기준 미기록 — 12_hc_genes_tao.sh 를 먼저 돌리세요)"
+    genes = {l.strip() for l in open(os.path.join(diff, "HC_genes_symbols.txt")) if l.strip()}
+    for l in open(tssf):
+        f = l.rstrip("\n").split("\t")
+        if len(f) < 4 or f[3] not in genes: continue
+        tss.setdefault(f[0], []).append((int(f[1]), f[3]))
+print("  유전자 목록 출처: " + GENE_SOURCE)
 for c in tss: tss[c].sort()
 pos = {c: [p for p, _ in v] for c, v in tss.items()}
 print("  HC 유전자 TSS: %d 개 (%d 유전자)" % (sum(len(v) for v in tss.values()), len(genes)))
@@ -150,7 +163,8 @@ print("  active %d / primed %d / k27only %d / unmarked %d"
 
 # 요약
 L = []
-L.append("Set B — Tao 2021 방식 (HC 유전자 TSS %g~%g kb + P1 SC 히스톤 마크)" % (min_kb/1000, max_kb/1000))
+L.append("Set B — Tao 2021 방식 (HC 유전자 TSS %g~%g kb + 히스톤 마크)" % (min_kb/1000, max_kb/1000))
+L.append("유전자 목록 출처: " + GENE_SOURCE)
 L.append("ATAC union 중 창 안: %d" % n_in)
 for c in ["active", "primed", "k27only", "unmarked"]:
     L.append("  %-9s %6d" % (c, sum(1 for r in rows if r["cls"] == c)))
